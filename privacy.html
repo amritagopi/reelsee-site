@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f13">
+  <title>Privacy Policy — REELSEE</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <style>
+    @font-face { font-family: Tektur; src: url('assets/Tektur-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    :root { --obsidian:#0d0f13; --gold:#fad980; --paper:#f5f3ed; --dust:#bab2a5; --line:#232934; --font:Tektur,sans-serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--obsidian); color:var(--paper); font:400 16px/1.7 var(--font); }
+    header, main, footer { max-width:860px; margin:0 auto; padding:24px 6%; }
+    header { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--paper); }
+    .brand img { width:34px; height:34px; object-fit:contain; }
+    .brand-name { font-size:15px; letter-spacing:.14em; }
+    .lang-switch { display:flex; gap:10px; }
+    .lang-switch button { background:transparent; border:1px solid var(--line); color:var(--dust); padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; }
+    .lang-switch button.active, .lang-switch button:hover { border-color:var(--gold); color:var(--gold); }
+    h1 { margin:12px 0 8px; font-size:clamp(28px,4vw,40px); font-weight:500; color:var(--gold); }
+    h2 { margin:32px 0 10px; font-size:20px; font-weight:500; color:var(--paper); }
+    p, li { color:var(--dust); }
+    ul { padding-left:20px; }
+    a { color:var(--gold); }
+    .meta { font-size:14px; color:var(--dust); margin-bottom:28px; }
+    .hidden { display:none; }
+    footer { border-top:1px solid var(--line); margin-top:48px; font-size:14px; color:var(--dust); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="assets/app-icon.png" alt="">
+      <span class="brand-name">REELSEE</span>
+    </a>
+    <div class="lang-switch">
+      <button type="button" id="btnEn" class="active">EN</button>
+      <button type="button" id="btnRu">RU</button>
+    </div>
+  </header>
+
+  <main>
+    <article id="docEn">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 13, 2026</p>
+      <p>REELSEE ("we", "our", or "the Application") is a desktop video and audio processing application for Windows. We respect your privacy and designed REELSEE so that your media files are processed locally on your device.</p>
+
+      <h2>1. Local Media Processing</h2>
+      <p>Your videos, audio tracks, transcripts, generated music, and project files are processed locally on your computer. We do not upload, view, or store your media files or transcripts on our servers.</p>
+
+      <h2>2. Information We Collect</h2>
+      <ul>
+        <li><strong>Licensing &amp; Trial Data:</strong> When you start a 7-day trial or activate a perpetual license, REELSEE communicates with our license server (hosted on Cloudflare) to verify your license status and trial eligibility.</li>
+        <li><strong>Payment Information:</strong> Purchases are processed by our payment provider (Tribute). We do not collect or store your credit card or banking details.</li>
+        <li><strong>Optional Diagnostics &amp; Analytics:</strong> If enabled in Settings ("Anonymous diagnostics and statistics"), REELSEE sends anonymous crash reports to Sentry and basic usage events (such as app startup, feature usage, and error codes) to PostHog using a random anonymous installation ID. Before any telemetry is sent, REELSEE automatically redacts local file paths, email addresses, license keys, tokens, transcripts, and prompts. You can disable telemetry at any time in Settings.</li>
+        <li><strong>Support Communications:</strong> If you email us at <a href="mailto:support@reelsee.org">support@reelsee.org</a>, we use your email address and message solely to respond to your request.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <ul>
+        <li>Cloudflare — license verification infrastructure</li>
+        <li>Tribute — payment processing</li>
+        <li>Sentry — optional crash reporting</li>
+        <li>PostHog — optional product analytics</li>
+        <li>Hugging Face — downloading optional AI models directly to your computer when you choose to install them</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Your Rights</h2>
+      <p>We retain licensing records only as long as necessary to provide access to your perpetual license and comply with legal obligations. You may disable telemetry at any time in REELSEE Settings or request deletion of your support correspondence by contacting <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>Email: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>Website: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docRu" class="hidden" lang="ru">
+      <h1>Политика конфиденциальности</h1>
+      <p class="meta">Дата обновления: 13 декабря 2026 г.</p>
+      <p>REELSEE — настольное приложение для обработки видео и аудио на Windows. Мы уважаем вашу приватность: все ваши медиафайлы обрабатываются локально на вашем компьютере.</p>
+
+      <h2>1. Локальная обработка файлов</h2>
+      <p>Ваши видео, аудиодорожки, расшифровки речи, сгенерированная музыка и файлы проектов обрабатываются локально на вашем ПК. Мы не загружаем, не просматриваем и не храним ваши медиафайлы на наших серверах.</p>
+
+      <h2>2. Какие данные мы обрабатываем</h2>
+      <ul>
+        <li><strong>Лицензирование и триал:</strong> при запуске 7-дневного пробного периода или активации бессрочной лицензии REELSEE обращается к серверу лицензий (на базе Cloudflare) для проверки статуса лицензии.</li>
+        <li><strong>Оплата:</strong> платежи обрабатываются через платёжный сервис Tribute. Мы не собираем и не храним данные ваших банковских карт.</li>
+        <li><strong>Опциональная диагностика и статистика:</strong> если в настройках включена опция «Анонимная диагностика и статистика», приложение отправляет анонимные отчёты об ошибках в Sentry и базовые события использования (запуск приложения, выбранный тип операции, коды ошибок) в PostHog с использованием случайного анонимного ID установки. Перед отправкой автоматически удаляются локальные пути к файлам, адреса электронной почты, лицензионные ключи, токены, тексты транскрипций и промпты. Вы можете отключить сбор телеметрии в любой момент в настройках.</li>
+        <li><strong>Обращения в поддержку:</strong> если вы пишете на <a href="mailto:support@reelsee.org">support@reelsee.org</a>, мы используем ваш email только для ответа на ваш запрос.</li>
+      </ul>
+
+      <h2>3. Сторонние сервисы</h2>
+      <ul>
+        <li>Cloudflare — сервер проверки лицензий</li>
+        <li>Tribute — приём платежей</li>
+        <li>Sentry — опциональные отчёты об ошибках</li>
+        <li>PostHog — опциональная продуктовая аналитика</li>
+        <li>Hugging Face — скачивание опциональных AI-моделей напрямую на ваш ПК по вашему подтверждению</li>
+      </ul>
+
+      <h2>4. Контакты</h2>
+      <p>По всем вопросам, связанным с приватностью и удалением данных, пишите на <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 REELSEE</span>
+    <div>
+      <a href="index.html">Home</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a>
+    </div>
+  </footer>
+
+  <script>
+    const docEn = document.getElementById('docEn');
+    const docRu = document.getElementById('docRu');
+    const btnEn = document.getElementById('btnEn');
+    const btnRu = document.getElementById('btnRu');
+    function setLang(lang) {
+      const isRu = lang === 'ru';
+      docEn.classList.toggle('hidden', isRu);
+      docRu.classList.toggle('hidden', !isRu);
+      btnEn.classList.toggle('active', !isRu);
+      btnRu.classList.toggle('active', isRu);
+      document.documentElement.lang = isRu ? 'ru' : 'en';
+    }
+    btnEn.addEventListener('click', () => setLang('en'));
+    btnRu.addEventListener('click', () => setLang('ru'));
+    if (new URLSearchParams(location.search).get('lang') === 'ru') setLang('ru');
+  </script>
+</body>
+</html>

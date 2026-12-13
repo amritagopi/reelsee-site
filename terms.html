@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f13">
+  <title>Terms of Service &amp; Refund Policy — REELSEE</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <style>
+    @font-face { font-family: Tektur; src: url('assets/Tektur-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    :root { --obsidian:#0d0f13; --gold:#fad980; --paper:#f5f3ed; --dust:#bab2a5; --line:#232934; --font:Tektur,sans-serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--obsidian); color:var(--paper); font:400 16px/1.7 var(--font); }
+    header, main, footer { max-width:860px; margin:0 auto; padding:24px 6%; }
+    header { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--paper); }
+    .brand img { width:34px; height:34px; object-fit:contain; }
+    .brand-name { font-size:15px; letter-spacing:.14em; }
+    .lang-switch { display:flex; gap:10px; }
+    .lang-switch button { background:transparent; border:1px solid var(--line); color:var(--dust); padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; }
+    .lang-switch button.active, .lang-switch button:hover { border-color:var(--gold); color:var(--gold); }
+    h1 { margin:12px 0 8px; font-size:clamp(28px,4vw,40px); font-weight:500; color:var(--gold); }
+    h2 { margin:32px 0 10px; font-size:20px; font-weight:500; color:var(--paper); }
+    p { color:var(--dust); }
+    a { color:var(--gold); }
+    .meta { font-size:14px; color:var(--dust); margin-bottom:28px; }
+    .hidden { display:none; }
+    footer { border-top:1px solid var(--line); margin-top:48px; font-size:14px; color:var(--dust); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="assets/app-icon.png" alt="">
+      <span class="brand-name">REELSEE</span>
+    </a>
+    <div class="lang-switch">
+      <button type="button" id="btnEn" class="active">EN</button>
+      <button type="button" id="btnRu">RU</button>
+    </div>
+  </header>
+
+  <main>
+    <article id="docEn">
+      <h1>Terms of Service &amp; Refund Policy</h1>
+      <p class="meta">Last updated: December 13, 2026</p>
+
+      <h2>1. License</h2>
+      <p>REELSEE is distributed with a 7-day free trial so you can test the application on your hardware before purchasing. After the trial, you may purchase a perpetual license via Tribute. A license grants you a non-exclusive, non-transferable right to use REELSEE for personal or commercial video production.</p>
+
+      <h2>2. Hardware &amp; AI Components</h2>
+      <p>REELSEE runs locally on Windows. Processing speed depends on your computer's hardware (CPU/GPU), selected settings, and media duration. Optional AI models and GPU acceleration packages are downloaded only with your explicit confirmation.</p>
+
+      <h2>3. Refund Policy</h2>
+      <p>Because REELSEE includes a full 7-day free trial, we encourage you to verify compatibility with your PC before purchasing. If you experience a critical technical issue after purchase that our support team cannot resolve, contact us at <a href="mailto:support@reelsee.org">support@reelsee.org</a> within 14 days of purchase with your order details, and we will assist you or issue a refund.</p>
+
+      <h2>4. Support</h2>
+      <p>For licensing, activation, or technical help, email <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+
+    <article id="docRu" class="hidden" lang="ru">
+      <h1>Условия использования и политика возврата</h1>
+      <p class="meta">Дата обновления: 13 декабря 2026 г.</p>
+
+      <h2>1. Лицензия</h2>
+      <p>REELSEE распространяется с 7-дневным бесплатным пробным периодом, чтобы вы могли проверить работу приложения на своём компьютере до покупки. После триала можно приобрести бессрочную лицензию через Tribute. Лицензия даёт неисключительное право использовать REELSEE для личного и коммерческого создания видео.</p>
+
+      <h2>2. Оборудование и AI-компоненты</h2>
+      <p>REELSEE работает локально на Windows. Скорость обработки зависит от технических характеристик вашего устройства (CPU/GPU), выбранных параметров и длительности ролика. Дополнительные AI-модели и пакеты GPU-ускорения скачиваются только после вашего явного подтверждения.</p>
+
+      <h2>3. Политика возврата</h2>
+      <p>Поскольку в REELSEE предусмотрен полноценный 7-дневный триал, мы рекомендуем проверить совместимость с вашим ПК до покупки. Если после оплаты возникла критическая техническая проблема, которую наша поддержка не смогла решить, напишите на <a href="mailto:support@reelsee.org">support@reelsee.org</a> в течение 14 дней с момента покупки, и мы поможем или оформим возврат.</p>
+
+      <h2>4. Поддержка</h2>
+      <p>По вопросам лицензий, активации и технической поддержки пишите на <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 REELSEE</span>
+    <div>
+      <a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a>
+    </div>
+  </footer>
+
+  <script>
+    const docEn = document.getElementById('docEn');
+    const docRu = document.getElementById('docRu');
+    const btnEn = document.getElementById('btnEn');
+    const btnRu = document.getElementById('btnRu');
+    function setLang(lang) {
+      const isRu = lang === 'ru';
+      docEn.classList.toggle('hidden', isRu);
+      docRu.classList.toggle('hidden', !isRu);
+      btnEn.classList.toggle('active', !isRu);
+      btnRu.classList.toggle('active', isRu);
+      document.documentElement.lang = isRu ? 'ru' : 'en';
+    }
+    btnEn.addEventListener('click', () => setLang('en'));
+    btnRu.addEventListener('click', () => setLang('ru'));
+    if (new URLSearchParams(location.search).get('lang') === 'ru') setLang('ru');
+  </script>
+</body>
+</html>
