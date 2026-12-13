@@ -307,7 +307,7 @@
           <p class="faq-desc" data-i18n="faqDesc">Всё, что нужно знать о работе и возможностях REELSEE</p>
           <div class="faq-aside">
             <p class="faq-aside-text" data-i18n="faqAsideText">Не нашли ответ на свой вопрос?</p>
-            <a href="mailto:support@reelsee.app" class="faq-aside-link" data-i18n="faqAsideLink">напишите в поддержку →</a>
+            <a href="mailto:support@reelsee.org" class="faq-aside-link" data-i18n="faqAsideLink">напишите в поддержку →</a>
           </div>
         </div>
 
@@ -388,7 +388,7 @@
   <footer>
     <div data-i18n="footer">© 2026 REELSEE</div>
     <div data-i18n="footerTag">творческое пространство</div>
-    <div class="footer-links"><a href="#" id="privacyLink" data-i18n="privacyLink">политика конфиденциальности</a><a href="mailto:support@reelsee.app" data-i18n="support">поддержка</a></div>
+    <div class="footer-links"><a href="privacy.html" id="privacyLink" data-i18n="privacyLink">политика конфиденциальности</a><a href="terms.html" id="termsLink" data-i18n="termsLink">условия и возврат</a><a href="mailto:support@reelsee.org" data-i18n="support">поддержка</a></div>
   </footer>
   <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
     <div class="modal-box">
@@ -460,7 +460,7 @@
         "card7Badge": "100% On-Device • Офлайн",
         "footer": "© 2026 REELSEE",
         "footerTag": "творческое пространство",
-        "privacyLink": "политика конфиденциальности",
+        "privacyLink": "политика конфиденциальности", "termsLink": "условия и возврат",
         "support": "поддержка",
         "close": "закрыть",
         "switchLanguage": "переключить на английский",
@@ -528,7 +528,7 @@
         "card7Badge": "100% On-Device • Offline",
         "footer": "© 2026 REELSEE",
         "footerTag": "creator workspace",
-        "privacyLink": "privacy policy",
+        "privacyLink": "privacy policy", "termsLink": "terms & refunds",
         "support": "support",
         "close": "close",
         "switchLanguage": "switch to russian",
@@ -850,7 +850,6 @@
   </script>
   <script>
     const privacyModal = document.getElementById('privacyModal');
-    document.getElementById('privacyLink').addEventListener('click', function (event) { event.preventDefault(); privacyModal.classList.add('active'); document.getElementById('privacyClose').focus(); });
     document.getElementById('privacyClose').addEventListener('click', function () { privacyModal.classList.remove('active'); document.getElementById('privacyLink').focus(); });
     privacyModal.addEventListener('click', function (event) { if (event.target === privacyModal) privacyModal.classList.remove('active'); });
     document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && privacyModal.classList.contains('active')) { privacyModal.classList.remove('active'); document.getElementById('privacyLink').focus(); } });
