@@ -33,6 +33,7 @@
     .meta { font-size:14px; color:var(--dust); margin-bottom:28px; }
     .hidden { display:none; }
     footer { border-top:1px solid var(--line); margin-top:48px; font-size:14px; color:var(--dust); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    footer > div { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; width:100%; }
   </style>
 </head>
 <body>
@@ -41,10 +42,18 @@
       <img src="assets/app-icon.png?v=2" alt="">
       <span class="brand-name">REELSEE</span>
     </a>
-    <label for="langToggle" class="visually-hidden">Language / Язык</label>
-    <select class="lang-select" id="langToggle" aria-label="Language / Язык">
-      <option value="en">English</option>
+    <label for="langToggle" id="langLabel" class="visually-hidden">Language</label>
+    <select class="lang-select" id="langToggle">
       <option value="ru">Русский</option>
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="pt-BR">Português</option>
+      <option value="zh-CN">中文</option>
     </select>
   </header>
 
@@ -82,44 +91,238 @@
       <h2>4. Поддержка</h2>
       <p>По вопросам лицензий, активации и технической поддержки пишите на <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
     </article>
+
+    <article id="docDe" class="hidden" lang="de">
+      <h1>Nutzungsbedingungen und Rückerstattungsrichtlinie</h1>
+      <p class="meta">Zuletzt aktualisiert: 13. Dezember 2026</p>
+
+      <h2>1. Lizenz</h2>
+      <p>REELSEE wird mit einer 7-tägigen kostenlosen Testphase angeboten, damit Sie die Anwendung vor dem Kauf auf Ihrer Hardware testen können. Nach Ablauf der Testphase können Sie über Tribute eine unbefristete Lizenz erwerben. Die Lizenz gewährt Ihnen ein nicht ausschließliches, nicht übertragbares Recht, REELSEE für die persönliche oder kommerzielle Videoproduktion zu nutzen.</p>
+
+      <h2>2. Hardware und KI-Komponenten</h2>
+      <p>REELSEE läuft lokal unter Windows. Die Verarbeitungsgeschwindigkeit hängt von der Hardware Ihres Computers (CPU/GPU), den ausgewählten Einstellungen und der Mediendauer ab. Optionale KI-Modelle und GPU-Beschleunigungspakete werden nur mit Ihrer ausdrücklichen Bestätigung heruntergeladen.</p>
+
+      <h2>3. Rückerstattungsrichtlinie</h2>
+      <p>Da REELSEE eine vollständige 7-tägige kostenlose Testphase umfasst, empfehlen wir Ihnen, vor dem Kauf die Kompatibilität mit Ihrem PC zu prüfen. Wenn nach dem Kauf ein kritisches technisches Problem auftritt, das unser Support-Team nicht beheben kann, kontaktieren Sie uns innerhalb von 14 Tagen nach dem Kauf unter <a href="mailto:support@reelsee.org">support@reelsee.org</a> und geben Sie Ihre Bestelldaten an. Wir helfen Ihnen dann oder veranlassen eine Rückerstattung.</p>
+
+      <h2>4. Support</h2>
+      <p>Bei Fragen zu Lizenzierung, Aktivierung oder technischer Unterstützung schreiben Sie bitte an <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+
+    <article id="docEs" class="hidden" lang="es">
+      <h1>Términos del servicio y política de reembolso</h1>
+      <p class="meta">Última actualización: 13 de diciembre de 2026</p>
+
+      <h2>1. Licencia</h2>
+      <p>REELSEE se distribuye con una prueba gratuita de 7 días para que puedas probar la aplicación en tu hardware antes de comprarla. Después de la prueba, puedes adquirir una licencia perpetua a través de Tribute. La licencia te concede un derecho no exclusivo e intransferible para usar REELSEE en la producción de vídeo personal o comercial.</p>
+
+      <h2>2. Hardware y componentes de IA</h2>
+      <p>REELSEE funciona localmente en Windows. La velocidad de procesamiento depende del hardware de tu ordenador (CPU/GPU), de los ajustes seleccionados y de la duración del contenido multimedia. Los modelos de IA opcionales y los paquetes de aceleración por GPU solo se descargan con tu confirmación explícita.</p>
+
+      <h2>3. Política de reembolso</h2>
+      <p>Como REELSEE incluye una prueba gratuita completa de 7 días, te recomendamos que compruebes la compatibilidad con tu PC antes de comprarlo. Si después de la compra tienes un problema técnico crítico que nuestro equipo de soporte no puede resolver, escríbenos a <a href="mailto:support@reelsee.org">support@reelsee.org</a> dentro de los 14 días posteriores a la compra e incluye los datos de tu pedido; te ayudaremos o emitiremos un reembolso.</p>
+
+      <h2>4. Soporte</h2>
+      <p>Para consultas sobre licencias, activación o asistencia técnica, escribe a <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+
+    <article id="docFr" class="hidden" lang="fr">
+      <h1>Conditions d’utilisation et politique de remboursement</h1>
+      <p class="meta">Dernière mise à jour : 13 décembre 2026</p>
+
+      <h2>1. Licence</h2>
+      <p>REELSEE est distribué avec un essai gratuit de 7 jours afin que vous puissiez tester l’application sur votre matériel avant de l’acheter. À l’issue de l’essai, vous pouvez acheter une licence perpétuelle via Tribute. Cette licence vous accorde un droit non exclusif et non transférable d’utiliser REELSEE pour la production vidéo personnelle ou commerciale.</p>
+
+      <h2>2. Matériel et composants d’IA</h2>
+      <p>REELSEE fonctionne localement sous Windows. La vitesse de traitement dépend du matériel de votre ordinateur (CPU/GPU), des paramètres sélectionnés et de la durée du média. Les modèles d’IA facultatifs et les modules d’accélération GPU ne sont téléchargés qu’avec votre confirmation explicite.</p>
+
+      <h2>3. Politique de remboursement</h2>
+      <p>REELSEE comprenant un essai gratuit complet de 7 jours, nous vous recommandons de vérifier la compatibilité avec votre PC avant l’achat. Si vous rencontrez après l’achat un problème technique critique que notre équipe d’assistance ne peut pas résoudre, contactez-nous à <a href="mailto:support@reelsee.org">support@reelsee.org</a> dans les 14 jours suivant l’achat en indiquant les détails de votre commande ; nous vous aiderons ou procéderons à un remboursement.</p>
+
+      <h2>4. Assistance</h2>
+      <p>Pour toute question relative aux licences, à l’activation ou à l’assistance technique, écrivez à <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+
+    <article id="docHi" class="hidden" lang="hi">
+      <h1>सेवा की शर्तें और धन-वापसी नीति</h1>
+      <p class="meta">अंतिम अपडेट: 13 दिसंबर 2026</p>
+
+      <h2>1. लाइसेंस</h2>
+      <p>REELSEE के साथ 7-दिन का निःशुल्क परीक्षण दिया जाता है, ताकि आप खरीदने से पहले अपने हार्डवेयर पर ऐप्लिकेशन को आज़मा सकें। परीक्षण के बाद, आप Tribute के माध्यम से स्थायी लाइसेंस खरीद सकते हैं। लाइसेंस आपको व्यक्तिगत या व्यावसायिक वीडियो निर्माण के लिए REELSEE का उपयोग करने का गैर-अनन्य, गैर-हस्तांतरणीय अधिकार देता है।</p>
+
+      <h2>2. हार्डवेयर और AI घटक</h2>
+      <p>REELSEE Windows पर स्थानीय रूप से चलता है। प्रोसेसिंग की गति आपके कंप्यूटर के हार्डवेयर (CPU/GPU), चुनी गई सेटिंग्स और मीडिया की अवधि पर निर्भर करती है। वैकल्पिक AI मॉडल और GPU एक्सेलेरेशन पैकेज केवल आपकी स्पष्ट पुष्टि के बाद डाउनलोड किए जाते हैं।</p>
+
+      <h2>3. धन-वापसी नीति</h2>
+      <p>REELSEE में पूरे 7 दिनों का निःशुल्क परीक्षण शामिल है, इसलिए हम आपको खरीदने से पहले अपने PC के साथ संगतता जाँचने की सलाह देते हैं। यदि खरीद के बाद कोई गंभीर तकनीकी समस्या आती है जिसे हमारी सहायता टीम हल नहीं कर सकती, तो खरीद की तारीख से 14 दिनों के भीतर अपने ऑर्डर का विवरण देकर <a href="mailto:support@reelsee.org">support@reelsee.org</a> पर हमसे संपर्क करें। हम आपकी सहायता करेंगे या धन-वापसी जारी करेंगे।</p>
+
+      <h2>4. सहायता</h2>
+      <p>लाइसेंस, सक्रियण या तकनीकी सहायता के लिए <a href="mailto:support@reelsee.org">support@reelsee.org</a> पर ईमेल करें।</p>
+    </article>
+
+    <article id="docJa" class="hidden" lang="ja">
+      <h1>利用規約および返金ポリシー</h1>
+      <p class="meta">最終更新日：2026年12月13日</p>
+
+      <h2>1. ライセンス</h2>
+      <p>REELSEEには7日間の無料トライアルが付属しており、ご購入前にお使いのハードウェアでアプリケーションをお試しいただけます。トライアル終了後、Tributeを通じて永続ライセンスをご購入いただけます。ライセンスにより、個人または商用の動画制作にREELSEEを使用する非独占的かつ譲渡不可の権利が付与されます。</p>
+
+      <h2>2. ハードウェアおよびAIコンポーネント</h2>
+      <p>REELSEEはWindows上でローカルに動作します。処理速度は、お使いのコンピューターのハードウェア（CPU/GPU）、選択した設定、メディアの長さによって異なります。オプションのAIモデルおよびGPUアクセラレーションパッケージは、お客様の明示的な確認があった場合にのみダウンロードされます。</p>
+
+      <h2>3. 返金ポリシー</h2>
+      <p>REELSEEには7日間の無料トライアルがすべて含まれているため、ご購入前にお使いのPCとの互換性をご確認いただくことをおすすめします。ご購入後に、サポートチームが解決できない重大な技術的問題が発生した場合は、ご購入から14日以内に注文の詳細を添えて <a href="mailto:support@reelsee.org">support@reelsee.org</a> までご連絡ください。問題の解決をお手伝いするか、返金いたします。</p>
+
+      <h2>4. サポート</h2>
+      <p>ライセンス、アクティベーション、技術的なサポートについては、<a href="mailto:support@reelsee.org">support@reelsee.org</a> までメールでお問い合わせください。</p>
+    </article>
+
+    <article id="docKo" class="hidden" lang="ko">
+      <h1>서비스 이용 약관 및 환불 정책</h1>
+      <p class="meta">최종 업데이트: 2026년 12월 13일</p>
+
+      <h2>1. 라이선스</h2>
+      <p>REELSEE는 구매 전에 사용 중인 하드웨어에서 애플리케이션을 테스트할 수 있도록 7일 무료 체험을 제공합니다. 체험 기간이 끝난 후 Tribute를 통해 영구 라이선스를 구매할 수 있습니다. 라이선스는 개인 또는 상업용 영상 제작을 위해 REELSEE를 사용할 수 있는 비독점적이고 양도 불가능한 권리를 부여합니다.</p>
+
+      <h2>2. 하드웨어 및 AI 구성 요소</h2>
+      <p>REELSEE는 Windows에서 로컬로 실행됩니다. 처리 속도는 컴퓨터 하드웨어(CPU/GPU), 선택한 설정, 미디어 길이에 따라 달라집니다. 선택 사항인 AI 모델과 GPU 가속 패키지는 사용자의 명시적 확인이 있을 때만 다운로드됩니다.</p>
+
+      <h2>3. 환불 정책</h2>
+      <p>REELSEE에는 7일 전체 무료 체험이 포함되어 있으므로 구매 전에 PC와의 호환성을 확인하시기 바랍니다. 구매 후 지원팀이 해결할 수 없는 심각한 기술 문제가 발생하면 구매일로부터 14일 이내에 주문 정보를 포함하여 <a href="mailto:support@reelsee.org">support@reelsee.org</a>로 문의해 주세요. 문제 해결을 도와드리거나 환불을 진행해 드립니다.</p>
+
+      <h2>4. 지원</h2>
+      <p>라이선스, 활성화 또는 기술 지원에 대한 문의는 <a href="mailto:support@reelsee.org">support@reelsee.org</a>로 이메일을 보내 주세요.</p>
+    </article>
+
+    <article id="docPt" class="hidden" lang="pt-BR">
+      <h1>Termos de Serviço e Política de Reembolso</h1>
+      <p class="meta">Última atualização: 13 de dezembro de 2026</p>
+
+      <h2>1. Licença</h2>
+      <p>O REELSEE é distribuído com um período de avaliação gratuito de 7 dias para que você possa testar o aplicativo no seu hardware antes de comprá-lo. Após o período de avaliação, você pode adquirir uma licença perpétua pelo Tribute. A licença concede a você o direito não exclusivo e intransferível de usar o REELSEE na produção de vídeos pessoais ou comerciais.</p>
+
+      <h2>2. Hardware e componentes de IA</h2>
+      <p>O REELSEE funciona localmente no Windows. A velocidade de processamento depende do hardware do seu computador (CPU/GPU), das configurações selecionadas e da duração da mídia. Modelos de IA opcionais e pacotes de aceleração por GPU só são baixados com sua confirmação explícita.</p>
+
+      <h2>3. Política de Reembolso</h2>
+      <p>Como o REELSEE inclui um período completo de avaliação gratuita de 7 dias, recomendamos que você verifique a compatibilidade com seu PC antes da compra. Se você tiver um problema técnico crítico após a compra que nossa equipe de suporte não consiga resolver, entre em contato pelo <a href="mailto:support@reelsee.org">support@reelsee.org</a> em até 14 dias após a compra, informando os detalhes do pedido, e ajudaremos você ou emitiremos um reembolso.</p>
+
+      <h2>4. Suporte</h2>
+      <p>Para obter ajuda com licenciamento, ativação ou suporte técnico, envie um e-mail para <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+    </article>
+
+    <article id="docZh" class="hidden" lang="zh-CN">
+      <h1>服务条款与退款政策</h1>
+      <p class="meta">最后更新：2026年12月13日</p>
+
+      <h2>1. 许可证</h2>
+      <p>REELSEE 提供完整的 7 天免费试用期，您可以在购买前使用自己的硬件测试本应用。试用期结束后，您可以通过 Tribute 购买永久许可证。该许可证授予您非独占、不可转让的权利，可将 REELSEE 用于个人或商业视频制作。</p>
+
+      <h2>2. 硬件与 AI 组件</h2>
+      <p>REELSEE 在 Windows 上本地运行。处理速度取决于您电脑的硬件（CPU/GPU）、所选设置以及媒体时长。可选 AI 模型和 GPU 加速包仅会在您明确确认后下载。</p>
+
+      <h2>3. 退款政策</h2>
+      <p>由于 REELSEE 提供完整的 7 天免费试用，我们建议您在购买前确认其与您的 PC 兼容。购买后，如果您遇到我们的支持团队无法解决的严重技术问题，请在购买后 14 天内将订单详情发送至 <a href="mailto:support@reelsee.org">support@reelsee.org</a> 联系我们，我们将为您提供帮助或办理退款。</p>
+
+      <h2>4. 支持</h2>
+      <p>如需咨询许可证、激活或技术支持，请发送电子邮件至 <a href="mailto:support@reelsee.org">support@reelsee.org</a>。</p>
+    </article>
   </main>
 
   <footer>
-    <span>© 2026 REELSEE</span>
-    <div>
-      <a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a>
-    </div>
+    <div id="footerEn"><span>© 2026 REELSEE</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerRu" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">Главная</a> · <a href="privacy.html">Конфиденциальность</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerDe" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">Startseite</a> · <a href="privacy.html">Datenschutz</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerEs" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">Inicio</a> · <a href="privacy.html">Privacidad</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerFr" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">Accueil</a> · <a href="privacy.html">Confidentialité</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerHi" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">होम</a> · <a href="privacy.html">गोपनीयता</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerJa" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">ホーム</a> · <a href="privacy.html">プライバシー</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerKo" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">홈</a> · <a href="privacy.html">개인정보 보호</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerPt" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">Início</a> · <a href="privacy.html">Privacidade</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
+    <div id="footerZh" class="hidden"><span>© 2026 REELSEE</span><span><a href="index.html">首页</a> · <a href="privacy.html">隐私政策</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a></span></div>
   </footer>
 
   <script>
-    const docEn = document.getElementById('docEn');
-    const docRu = document.getElementById('docRu');
+    const supportedLangs = ['ru', 'en', 'de', 'es', 'fr', 'hi', 'ja', 'ko', 'pt-BR', 'zh-CN'];
+    const articleIds = { 'pt-BR': 'docPt', 'zh-CN': 'docZh' };
+    const footerIds = { 'pt-BR': 'footerPt', 'zh-CN': 'footerZh' };
+    const articles = Object.fromEntries(supportedLangs.map(lang => [lang, document.getElementById(articleIds[lang] || `doc${lang[0].toUpperCase()}${lang.slice(1)}`)]));
+    const footers = Object.fromEntries(supportedLangs.map(lang => [lang, document.getElementById(footerIds[lang] || `footer${lang[0].toUpperCase()}${lang.slice(1)}`)]));
     const langSelect = document.getElementById('langToggle');
-    const titles = { en: 'Terms of Service & Refund Policy — REELSEE', ru: 'Условия использования и возврата — REELSEE' };
+    const langLabel = document.getElementById('langLabel');
+    const titles = {
+      en: 'Terms of Service & Refund Policy — REELSEE',
+      ru: 'Условия использования и возврата — REELSEE',
+      de: 'Nutzungsbedingungen und Rückerstattungsrichtlinie — REELSEE',
+      es: 'Términos del servicio y política de reembolso — REELSEE',
+      fr: 'Conditions d’utilisation et politique de remboursement — REELSEE',
+      hi: 'सेवा की शर्तें और धन-वापसी नीति — REELSEE',
+      ja: '利用規約および返金ポリシー — REELSEE',
+      ko: '서비스 이용 약관 및 환불 정책 — REELSEE',
+      'pt-BR': 'Termos de Serviço e Política de Reembolso — REELSEE',
+      'zh-CN': '服务条款与退款政策 — REELSEE'
+    };
+    const langLabels = { en: 'Language', ru: 'Язык', de: 'Sprache', es: 'Idioma', fr: 'Langue', hi: 'भाषा', ja: '言語', ko: '언어', 'pt-BR': 'Idioma', 'zh-CN': '语言' };
     function setLang(lang) {
-      const isRu = lang === 'ru';
-      docEn.classList.toggle('hidden', isRu);
-      docRu.classList.toggle('hidden', !isRu);
-      document.documentElement.lang = isRu ? 'ru' : 'en';
-      document.title = titles[isRu ? 'ru' : 'en'];
-      langSelect.value = isRu ? 'ru' : 'en';
+      supportedLangs.forEach(code => {
+        articles[code].classList.toggle('hidden', code !== lang);
+        footers[code].classList.toggle('hidden', code !== lang);
+      });
+      document.documentElement.lang = lang;
+      document.title = titles[lang];
+      langLabel.textContent = langLabels[lang];
+      langSelect.value = lang;
+      document.querySelectorAll('a[href="index.html"], a[href="privacy.html"], a[href="terms.html"]').forEach(link => {
+        link.setAttribute('href', link.getAttribute('href').split('?')[0] + '?lang=' + lang);
+      });
+      try {
+        const currentUrl = new URL(window.location.href);
+        currentUrl.searchParams.set('lang', lang);
+        window.history.replaceState(null, '', currentUrl);
+      } catch (e) {}
+      saveLang(lang);
     }
     const LANG_KEY = 'reelsee-site-lang';
     function saveLang(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch (e) {} }
     langSelect.addEventListener('change', () => {
-      const lang = langSelect.value === 'ru' ? 'ru' : 'en';
+      const lang = supportedLangs.includes(langSelect.value) ? langSelect.value : 'en';
       setLang(lang);
       saveLang(lang);
     });
+    function preferredLang(language) {
+      const normalized = (language || '').replace('_', '-').toLowerCase();
+      if (normalized.startsWith('pt')) return 'pt-BR';
+      if (normalized.startsWith('zh')) return 'zh-CN';
+      const prefix = normalized.split('-')[0];
+      return supportedLangs.includes(prefix) ? prefix : null;
+    }
+    function browserPreferredLang() {
+      const preferences = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ''];
+      return preferences.map(preferredLang).find(Boolean) || 'en';
+    }
+    function normalizeLang(language) {
+      if (supportedLangs.includes(language)) return language;
+      const normalized = (language || '').replace('_', '-').toLowerCase();
+      if (normalized === 'pt' || normalized.startsWith('pt-')) return 'pt-BR';
+      if (normalized === 'zh' || normalized.startsWith('zh-')) return 'zh-CN';
+      return supportedLangs.includes(normalized) ? normalized : null;
+    }
     (function initLang() {
-      let lang = (navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en';
+      const queryLang = normalizeLang(new URLSearchParams(location.search).get('lang'));
+      if (queryLang) {
+        setLang(queryLang);
+        return;
+      }
       try {
-        const q = new URLSearchParams(location.search).get('lang');
-        const saved = localStorage.getItem(LANG_KEY);
-        if (q === 'ru' || q === 'en') lang = q;
-        else if (saved === 'ru' || saved === 'en') lang = saved;
+        const savedLang = normalizeLang(localStorage.getItem(LANG_KEY));
+        if (savedLang) {
+          setLang(savedLang);
+          return;
+        }
       } catch (e) {}
-      setLang(lang);
+      setLang(browserPreferredLang());
     })();
   </script>
 </body>

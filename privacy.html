@@ -42,10 +42,18 @@
       <img src="assets/app-icon.png?v=2" alt="">
       <span class="brand-name">REELSEE</span>
     </a>
-    <label for="langToggle" class="visually-hidden">Language / Язык</label>
-    <select class="lang-select" id="langToggle" aria-label="Language / Язык">
-      <option value="en">English</option>
+    <label for="langToggle" class="visually-hidden" id="langLabel">Language</label>
+    <select class="lang-select" id="langToggle">
       <option value="ru">Русский</option>
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="pt-BR">Português</option>
+      <option value="zh-CN">中文</option>
     </select>
   </header>
 
@@ -110,44 +118,352 @@
       <h2>4. Контакты</h2>
       <p>По всем вопросам, связанным с приватностью и удалением данных, пишите на <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
     </article>
+
+    <article id="docDe" class="hidden" lang="de">
+      <h1>Datenschutzerklärung</h1>
+      <p class="meta">Zuletzt aktualisiert: 14. Dezember 2026</p>
+      <p>REELSEE („wir“, „unser“ oder „die Anwendung“) ist eine Desktop-Anwendung zur Verarbeitung von Video und Audio für Windows. Wir respektieren Ihre Privatsphäre und haben REELSEE so entwickelt, dass Ihre Mediendateien lokal auf Ihrem Gerät verarbeitet werden.</p>
+
+      <h2>1. Lokale Verarbeitung von Mediendateien</h2>
+      <p>Ihre Videos, Audiospuren, Transkripte, generierte Musik und Projektdateien werden lokal auf Ihrem Computer verarbeitet. Wir laden Ihre Mediendateien oder Transkripte nicht auf unsere Server hoch, sehen sie nicht ein und speichern sie dort nicht.</p>
+
+      <h2>2. Welche Informationen wir erheben</h2>
+      <ul>
+        <li><strong>Lizenz- und Testdaten:</strong> Wenn Sie eine 7-tägige Testphase starten oder eine unbefristete Lizenz aktivieren, kommuniziert REELSEE mit unserem auf Cloudflare gehosteten Lizenzserver, um Ihren Lizenzstatus und Ihre Berechtigung für die Testphase zu überprüfen.</li>
+        <li><strong>Zahlungsinformationen:</strong> Käufe werden über unseren Zahlungsanbieter Tribute abgewickelt. Wir erheben oder speichern keine Kreditkarten- oder Bankdaten von Ihnen.</li>
+        <li><strong>Anonyme Diagnose und Analysen:</strong> Diese Funktion ist standardmäßig aktiviert und Sie können sie jederzeit in den Einstellungen („Anonyme Diagnose und Statistiken“) deaktivieren. Solange sie aktiviert ist, sendet REELSEE anonyme Absturzberichte an Sentry und grundlegende Nutzungsereignisse (zum Beispiel App-Start, Funktionsnutzung und Fehlercodes) unter Verwendung einer zufälligen anonymen Installations-ID an PostHog. Vor dem Versand jeglicher Telemetriedaten entfernt REELSEE automatisch lokale Dateipfade, E-Mail-Adressen, Lizenzschlüssel, Tokens, Transkripte und Prompts. Wenn Sie die Funktion deaktivieren, sendet REELSEE diese Daten nicht mehr.</li>
+        <li><strong>Kommunikation mit dem Support:</strong> Wenn Sie uns unter <a href="mailto:support@reelsee.org">support@reelsee.org</a> eine E-Mail senden, verwenden wir Ihre E-Mail-Adresse und Nachricht ausschließlich, um auf Ihre Anfrage zu antworten.</li>
+      </ul>
+
+      <h2>3. Dienste von Drittanbietern</h2>
+      <ul>
+        <li>Cloudflare — Infrastruktur zur Lizenzprüfung</li>
+        <li>Tribute — Zahlungsabwicklung</li>
+        <li>Sentry — Absturzberichte; standardmäßig aktiviert und in den Einstellungen deaktivierbar (Daten werden in der Europäischen Union, Region Deutschland, gespeichert)</li>
+        <li>PostHog — Produktanalysen; standardmäßig aktiviert und in den Einstellungen deaktivierbar (PostHog EU Cloud, Daten werden in der Europäischen Union gespeichert)</li>
+        <li>Hugging Face — Herunterladen optionaler KI-Modelle direkt auf Ihren Computer, wenn Sie deren Installation auswählen</li>
+      </ul>
+
+      <h2>4. Speicherung von Daten und Ihre Rechte</h2>
+      <p>Wir bewahren Lizenzdaten nur so lange auf, wie es erforderlich ist, um Ihnen den Zugriff auf Ihre unbefristete Lizenz zu ermöglichen und gesetzlichen Verpflichtungen nachzukommen. Sie können Telemetrie jederzeit in den REELSEE-Einstellungen deaktivieren oder die Löschung Ihrer Support-Korrespondenz anfordern, indem Sie <a href="mailto:support@reelsee.org">support@reelsee.org</a> kontaktieren.</p>
+
+      <h2>5. Kontakt</h2>
+      <p>E-Mail: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>Website: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docEs" class="hidden" lang="es">
+      <h1>Política de privacidad</h1>
+      <p class="meta">Última actualización: 14 de diciembre de 2026</p>
+      <p>REELSEE («nosotros», «nuestro» o «la Aplicación») es una aplicación de escritorio para procesar vídeo y audio en Windows. Respetamos tu privacidad y diseñamos REELSEE para que tus archivos multimedia se procesen localmente en tu dispositivo.</p>
+
+      <h2>1. Procesamiento local de archivos multimedia</h2>
+      <p>Tus vídeos, pistas de audio, transcripciones, música generada y archivos de proyecto se procesan localmente en tu ordenador. No subimos, consultamos ni almacenamos tus archivos multimedia ni tus transcripciones en nuestros servidores.</p>
+
+      <h2>2. Información que recopilamos</h2>
+      <ul>
+        <li><strong>Datos de licencia y prueba:</strong> Cuando inicias una prueba de 7 días o activas una licencia perpetua, REELSEE se comunica con nuestro servidor de licencias (alojado en Cloudflare) para verificar el estado de tu licencia y si cumples los requisitos para la prueba.</li>
+        <li><strong>Información de pago:</strong> Nuestro proveedor de pagos, Tribute, procesa las compras. No recopilamos ni almacenamos los datos de tu tarjeta de crédito ni de tu cuenta bancaria.</li>
+        <li><strong>Diagnósticos y analíticas anónimos:</strong> Esta función está activada de forma predeterminada y puedes desactivarla en cualquier momento en Configuración («Diagnósticos y estadísticas anónimos»). Mientras esté activada, REELSEE envía informes anónimos de fallos a Sentry y eventos básicos de uso (como el inicio de la aplicación, el uso de funciones y los códigos de error) a PostHog mediante un ID de instalación aleatorio y anónimo. Antes de enviar cualquier dato de telemetría, REELSEE elimina automáticamente las rutas de archivos locales, las direcciones de correo electrónico, las claves de licencia, los tokens, las transcripciones y las instrucciones. Al desactivarla, REELSEE deja de enviar estos datos.</li>
+        <li><strong>Comunicaciones con soporte:</strong> Si nos escribes a <a href="mailto:support@reelsee.org">support@reelsee.org</a>, usamos tu dirección de correo electrónico y tu mensaje únicamente para responder a tu solicitud.</li>
+      </ul>
+
+      <h2>3. Servicios de terceros</h2>
+      <ul>
+        <li>Cloudflare — infraestructura para verificar licencias</li>
+        <li>Tribute — procesamiento de pagos</li>
+        <li>Sentry — informes de fallos, activados de forma predeterminada y desactivables en Configuración (los datos se almacenan en la Unión Europea, región de Alemania)</li>
+        <li>PostHog — analíticas de producto, activadas de forma predeterminada y desactivables en Configuración (PostHog EU Cloud, los datos se almacenan en la Unión Europea)</li>
+        <li>Hugging Face — descarga de modelos de IA opcionales directamente en tu ordenador cuando eliges instalarlos</li>
+      </ul>
+
+      <h2>4. Conservación de datos y tus derechos</h2>
+      <p>Conservamos los registros de licencias solo durante el tiempo necesario para darte acceso a tu licencia perpetua y cumplir con las obligaciones legales. Puedes desactivar la telemetría en cualquier momento en la Configuración de REELSEE o solicitar que eliminemos la correspondencia con soporte escribiendo a <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+
+      <h2>5. Contacto</h2>
+      <p>Correo electrónico: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>Sitio web: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docFr" class="hidden" lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="meta">Dernière mise à jour : 14 décembre 2026</p>
+      <p>REELSEE (« nous », « notre » ou « l’Application ») est une application de bureau de traitement vidéo et audio pour Windows. Nous respectons votre vie privée et avons conçu REELSEE pour que vos fichiers multimédias soient traités localement sur votre appareil.</p>
+
+      <h2>1. Traitement local des fichiers multimédias</h2>
+      <p>Vos vidéos, pistes audio, transcriptions, musiques générées et fichiers de projet sont traités localement sur votre ordinateur. Nous ne téléversons pas vos fichiers multimédias ni vos transcriptions sur nos serveurs, nous ne les consultons pas et nous ne les y stockons pas.</p>
+
+      <h2>2. Informations que nous recueillons</h2>
+      <ul>
+        <li><strong>Données de licence et d’essai :</strong> Lorsque vous démarrez un essai de 7 jours ou activez une licence perpétuelle, REELSEE communique avec notre serveur de licences (hébergé sur Cloudflare) afin de vérifier l’état de votre licence et votre admissibilité à l’essai.</li>
+        <li><strong>Informations de paiement :</strong> Les achats sont traités par notre prestataire de paiement, Tribute. Nous ne recueillons ni ne stockons les données de votre carte de crédit ou de vos coordonnées bancaires.</li>
+        <li><strong>Diagnostics et analyses anonymes :</strong> Cette fonctionnalité est activée par défaut et vous pouvez la désactiver à tout moment dans les Paramètres (« Diagnostics et statistiques anonymes »). Tant qu’elle est activée, REELSEE envoie des rapports de plantage anonymes à Sentry et des événements d’utilisation de base (tels que le démarrage de l’application, l’utilisation des fonctionnalités et les codes d’erreur) à PostHog au moyen d’un identifiant d’installation aléatoire et anonyme. Avant tout envoi de télémétrie, REELSEE masque automatiquement les chemins d’accès aux fichiers locaux, les adresses e-mail, les clés de licence, les jetons, les transcriptions et les prompts. Lorsque vous la désactivez, REELSEE cesse d’envoyer ces données.</li>
+        <li><strong>Communications avec le support :</strong> Si vous nous écrivez à <a href="mailto:support@reelsee.org">support@reelsee.org</a>, nous utilisons votre adresse e-mail et votre message uniquement pour répondre à votre demande.</li>
+      </ul>
+
+      <h2>3. Services tiers</h2>
+      <ul>
+        <li>Cloudflare — infrastructure de vérification des licences</li>
+        <li>Tribute — traitement des paiements</li>
+        <li>Sentry — rapports de plantage, activés par défaut et désactivables dans les Paramètres (données stockées dans l’Union européenne, région Allemagne)</li>
+        <li>PostHog — analyses du produit, activées par défaut et désactivables dans les Paramètres (PostHog EU Cloud, données stockées dans l’Union européenne)</li>
+        <li>Hugging Face — téléchargement de modèles d’IA facultatifs directement sur votre ordinateur lorsque vous choisissez de les installer</li>
+      </ul>
+
+      <h2>4. Conservation des données et vos droits</h2>
+      <p>Nous conservons les dossiers de licence uniquement aussi longtemps que nécessaire pour vous donner accès à votre licence perpétuelle et respecter nos obligations légales. Vous pouvez désactiver la télémétrie à tout moment dans les Paramètres de REELSEE ou demander la suppression de vos échanges avec le support en contactant <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+
+      <h2>5. Nous contacter</h2>
+      <p>E-mail : <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>Site web : <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docHi" class="hidden" lang="hi">
+      <h1>गोपनीयता नीति</h1>
+      <p class="meta">अंतिम अपडेट: 14 दिसंबर 2026</p>
+      <p>REELSEE («हम», «हमारा» या «एप्लिकेशन») Windows के लिए वीडियो और ऑडियो प्रोसेस करने वाला डेस्कटॉप एप्लिकेशन है। हम आपकी गोपनीयता का सम्मान करते हैं और REELSEE को इस तरह बनाया है कि आपकी मीडिया फ़ाइलें आपके डिवाइस पर ही स्थानीय रूप से प्रोसेस हों।</p>
+
+      <h2>1. मीडिया का स्थानीय प्रोसेसिंग</h2>
+      <p>आपके वीडियो, ऑडियो ट्रैक, ट्रांसक्रिप्ट, जनरेट किया गया संगीत और प्रोजेक्ट फ़ाइलें आपके कंप्यूटर पर स्थानीय रूप से प्रोसेस की जाती हैं। हम आपकी मीडिया फ़ाइलों या ट्रांसक्रिप्ट को अपने सर्वर पर अपलोड, देखते या संग्रहीत नहीं करते हैं।</p>
+
+      <h2>2. हम कौन-सी जानकारी एकत्र करते हैं</h2>
+      <ul>
+        <li><strong>लाइसेंस और ट्रायल डेटा:</strong> जब आप 7-दिन का ट्रायल शुरू करते हैं या स्थायी लाइसेंस सक्रिय करते हैं, तो REELSEE लाइसेंस की स्थिति और ट्रायल की पात्रता जाँचने के लिए हमारे लाइसेंस सर्वर (Cloudflare पर होस्ट किया गया) से संपर्क करता है।</li>
+        <li><strong>भुगतान की जानकारी:</strong> खरीदारी हमारे भुगतान प्रदाता Tribute द्वारा प्रोसेस की जाती है। हम आपके क्रेडिट कार्ड या बैंक खाते का विवरण एकत्र या संग्रहीत नहीं करते हैं।</li>
+        <li><strong>अनाम डायग्नोस्टिक्स और एनालिटिक्स:</strong> यह सुविधा डिफ़ॉल्ट रूप से चालू रहती है और आप इसे सेटिंग्स («अनाम डायग्नोस्टिक्स और आँकड़े») में कभी भी बंद कर सकते हैं। चालू रहने पर, REELSEE Sentry को अनाम क्रैश रिपोर्ट और PostHog को एक यादृच्छिक अनाम इंस्टॉलेशन ID का उपयोग करके बुनियादी उपयोग इवेंट (जैसे ऐप शुरू होना, सुविधाओं का उपयोग और त्रुटि कोड) भेजता है। कोई भी टेलीमेट्री भेजने से पहले REELSEE स्थानीय फ़ाइल पथ, ईमेल पते, लाइसेंस कुंजियाँ, टोकन, ट्रांसक्रिप्ट और प्रॉम्प्ट अपने-आप हटा देता है। इसे बंद करने पर REELSEE यह डेटा भेजना बंद कर देता है।</li>
+        <li><strong>सहायता से संपर्क:</strong> यदि आप हमें <a href="mailto:support@reelsee.org">support@reelsee.org</a> पर ईमेल करते हैं, तो हम आपके ईमेल पते और संदेश का उपयोग केवल आपके अनुरोध का जवाब देने के लिए करते हैं।</li>
+      </ul>
+
+      <h2>3. तृतीय-पक्ष सेवाएँ</h2>
+      <ul>
+        <li>Cloudflare — लाइसेंस सत्यापन के लिए आधारभूत संरचना</li>
+        <li>Tribute — भुगतान प्रोसेसिंग</li>
+        <li>Sentry — क्रैश रिपोर्टिंग, डिफ़ॉल्ट रूप से चालू और सेटिंग्स में बंद की जा सकती है (डेटा यूरोपीय संघ के जर्मनी क्षेत्र में संग्रहीत होता है)</li>
+        <li>PostHog — उत्पाद एनालिटिक्स, डिफ़ॉल्ट रूप से चालू और सेटिंग्स में बंद की जा सकती है (PostHog EU Cloud, डेटा यूरोपीय संघ में संग्रहीत होता है)</li>
+        <li>Hugging Face — आपके चुनने पर वैकल्पिक AI मॉडल सीधे आपके कंप्यूटर पर डाउनलोड करना</li>
+      </ul>
+
+      <h2>4. डेटा रखने की अवधि और आपके अधिकार</h2>
+      <p>हम लाइसेंस रिकॉर्ड केवल उतने समय तक रखते हैं जितना आपकी स्थायी लाइसेंस तक पहुँच देने और कानूनी दायित्वों का पालन करने के लिए आवश्यक हो। आप REELSEE सेटिंग्स में कभी भी टेलीमेट्री बंद कर सकते हैं या <a href="mailto:support@reelsee.org">support@reelsee.org</a> से संपर्क करके सहायता-संबंधी पत्राचार हटाने का अनुरोध कर सकते हैं।</p>
+
+      <h2>5. हमसे संपर्क करें</h2>
+      <p>ईमेल: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>वेबसाइट: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docJa" class="hidden" lang="ja">
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">最終更新日：2026年12月14日</p>
+      <p>REELSEE（「当社」または「本アプリ」）は、Windows向けのデスクトップ動画・音声処理アプリケーションです。当社はお客様のプライバシーを尊重し、お客様のメディアファイルがデバイス上でローカルに処理されるようREELSEEを設計しています。</p>
+
+      <h2>1. メディアのローカル処理</h2>
+      <p>動画、音声トラック、文字起こし、生成された音楽、プロジェクトファイルは、お客様のコンピューター上でローカルに処理されます。当社のサーバーにメディアファイルや文字起こしをアップロード、閲覧、保存することはありません。</p>
+
+      <h2>2. 収集する情報</h2>
+      <ul>
+        <li><strong>ライセンスおよびトライアルデータ：</strong>7日間のトライアルを開始する場合、または永続ライセンスを有効化する場合、REELSEEはライセンスの状態とトライアルの利用資格を確認するため、Cloudflare上でホストされているライセンスサーバーと通信します。</li>
+        <li><strong>お支払い情報：</strong>購入の処理は決済プロバイダーのTributeが行います。当社がお客様のクレジットカード情報や銀行口座情報を収集または保存することはありません。</li>
+        <li><strong>匿名の診断および分析：</strong>この機能はデフォルトで有効になっており、設定の「匿名の診断と統計」からいつでも無効にできます。有効な間、REELSEEは匿名のクラッシュレポートをSentryに、基本的な使用イベント（アプリの起動、機能の使用、エラーコードなど）をランダムな匿名インストールIDを使用してPostHogに送信します。テレメトリーを送信する前に、REELSEEはローカルファイルパス、メールアドレス、ライセンスキー、トークン、文字起こし、プロンプトを自動的に削除します。無効にすると、REELSEEはこれらのデータの送信を停止します。</li>
+        <li><strong>サポートへのお問い合わせ：</strong><a href="mailto:support@reelsee.org">support@reelsee.org</a>宛てにメールをいただいた場合、お客様のメールアドレスとメッセージはお問い合わせへの返信のみに使用します。</li>
+      </ul>
+
+      <h2>3. 第三者サービス</h2>
+      <ul>
+        <li>Cloudflare — ライセンス確認インフラ</li>
+        <li>Tribute — 決済処理</li>
+        <li>Sentry — クラッシュレポート（デフォルトで有効、設定から無効にできます。データは欧州連合のドイツ地域に保存されます）</li>
+        <li>PostHog — プロダクト分析（デフォルトで有効、設定から無効にできます。PostHog EU Cloudを使用し、データは欧州連合に保存されます）</li>
+        <li>Hugging Face — お客様がインストールを選択した場合に、任意のAIモデルをお客様のコンピューターへ直接ダウンロード</li>
+      </ul>
+
+      <h2>4. データの保存期間とお客様の権利</h2>
+      <p>当社は、お客様が永続ライセンスを利用できるようにするため、また法的義務を遵守するために必要な期間に限り、ライセンス記録を保持します。REELSEEの設定からいつでもテレメトリーを無効にするか、<a href="mailto:support@reelsee.org">support@reelsee.org</a>までご連絡いただき、サポートとのやり取りの削除を請求できます。</p>
+
+      <h2>5. お問い合わせ</h2>
+      <p>メール：<a href="mailto:support@reelsee.org">support@reelsee.org</a><br>ウェブサイト：<a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docKo" class="hidden" lang="ko">
+      <h1>개인정보 처리방침</h1>
+      <p class="meta">최종 업데이트: 2026년 12월 14일</p>
+      <p>REELSEE(“당사” 또는 “애플리케이션”)는 Windows용 데스크톱 비디오 및 오디오 처리 애플리케이션이에요. 당사는 사용자의 개인정보를 존중하며, 사용자의 미디어 파일이 기기에서 로컬로 처리되도록 REELSEE를 설계했어요.</p>
+
+      <h2>1. 미디어 로컬 처리</h2>
+      <p>사용자의 비디오, 오디오 트랙, 트랜스크립트, 생성된 음악 및 프로젝트 파일은 컴퓨터에서 로컬로 처리돼요. 당사는 사용자의 미디어 파일이나 트랜스크립트를 서버에 업로드하거나 열람하거나 저장하지 않아요.</p>
+
+      <h2>2. 수집하는 정보</h2>
+      <ul>
+        <li><strong>라이선스 및 체험판 데이터:</strong> 7일 체험판을 시작하거나 영구 라이선스를 활성화하면 REELSEE는 라이선스 상태와 체험판 이용 자격을 확인하기 위해 Cloudflare에서 호스팅하는 라이선스 서버와 통신해요.</li>
+        <li><strong>결제 정보:</strong> 구매는 결제 제공업체 Tribute를 통해 처리돼요. 당사는 신용카드나 은행 계좌 정보를 수집하거나 저장하지 않아요.</li>
+        <li><strong>익명 진단 및 분석:</strong> 이 기능은 기본적으로 켜져 있으며, 설정의 “익명 진단 및 통계”에서 언제든지 끌 수 있어요. 기능이 켜져 있는 동안 REELSEE는 익명 충돌 보고서를 Sentry에 보내고, 무작위 익명 설치 ID를 사용해 기본 사용 이벤트(예: 앱 시작, 기능 사용 및 오류 코드)를 PostHog에 보내요. 텔레메트리를 보내기 전에 REELSEE는 로컬 파일 경로, 이메일 주소, 라이선스 키, 토큰, 트랜스크립트 및 프롬프트를 자동으로 삭제해요. 기능을 끄면 REELSEE는 이러한 데이터 전송을 중단해요.</li>
+        <li><strong>지원 문의:</strong> <a href="mailto:support@reelsee.org">support@reelsee.org</a>로 이메일을 보내면, 당사는 문의에 답변하는 목적으로만 이메일 주소와 메시지를 사용해요.</li>
+      </ul>
+
+      <h2>3. 제3자 서비스</h2>
+      <ul>
+        <li>Cloudflare — 라이선스 확인 인프라</li>
+        <li>Tribute — 결제 처리</li>
+        <li>Sentry — 충돌 보고. 기본적으로 켜져 있으며 설정에서 끌 수 있어요(데이터는 유럽연합 내 독일 리전에 저장돼요).</li>
+        <li>PostHog — 제품 분석. 기본적으로 켜져 있으며 설정에서 끌 수 있어요(PostHog EU Cloud를 사용하며 데이터는 유럽연합에 저장돼요).</li>
+        <li>Hugging Face — 사용자가 설치하기로 선택한 경우 선택 사항인 AI 모델을 컴퓨터에 직접 다운로드</li>
+      </ul>
+
+      <h2>4. 데이터 보관 및 사용자의 권리</h2>
+      <p>당사는 영구 라이선스 이용을 제공하고 법적 의무를 준수하는 데 필요한 기간에만 라이선스 기록을 보관해요. REELSEE 설정에서 언제든지 텔레메트리를 끄거나 <a href="mailto:support@reelsee.org">support@reelsee.org</a>에 문의해 지원 관련 대화의 삭제를 요청할 수 있어요.</p>
+
+      <h2>5. 문의하기</h2>
+      <p>이메일: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>웹사이트: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docPt" class="hidden" lang="pt-BR">
+      <h1>Política de Privacidade</h1>
+      <p class="meta">Última atualização: 14 de dezembro de 2026</p>
+      <p>REELSEE (“nós”, “nosso” ou “o Aplicativo”) é um aplicativo para desktop de processamento de vídeo e áudio para Windows. Respeitamos sua privacidade e projetamos o REELSEE para que seus arquivos de mídia sejam processados localmente no seu dispositivo.</p>
+
+      <h2>1. Processamento local de mídia</h2>
+      <p>Seus vídeos, faixas de áudio, transcrições, músicas geradas e arquivos de projeto são processados localmente no seu computador. Não enviamos, visualizamos nem armazenamos seus arquivos de mídia ou transcrições em nossos servidores.</p>
+
+      <h2>2. Informações que coletamos</h2>
+      <ul>
+        <li><strong>Dados de licença e período de avaliação:</strong> Quando você inicia um período de avaliação de 7 dias ou ativa uma licença perpétua, o REELSEE se comunica com nosso servidor de licenças (hospedado na Cloudflare) para verificar o status da sua licença e sua elegibilidade para o período de avaliação.</li>
+        <li><strong>Informações de pagamento:</strong> As compras são processadas pelo nosso provedor de pagamentos, Tribute. Não coletamos nem armazenamos os dados do seu cartão de crédito ou da sua conta bancária.</li>
+        <li><strong>Diagnósticos e análises anônimos:</strong> Esse recurso vem ativado por padrão, e você pode desativá-lo a qualquer momento em Configurações (“Diagnósticos e estatísticas anônimos”). Enquanto estiver ativado, o REELSEE envia relatórios anônimos de falhas para o Sentry e eventos básicos de uso (como inicialização do aplicativo, uso de recursos e códigos de erro) para o PostHog, usando um ID de instalação aleatório e anônimo. Antes do envio de qualquer telemetria, o REELSEE remove automaticamente caminhos de arquivos locais, endereços de e-mail, chaves de licença, tokens, transcrições e prompts. Ao desativar o recurso, o REELSEE para de enviar esses dados.</li>
+        <li><strong>Comunicações com o suporte:</strong> Se você nos enviar um e-mail para <a href="mailto:support@reelsee.org">support@reelsee.org</a>, usaremos seu endereço de e-mail e sua mensagem exclusivamente para responder à sua solicitação.</li>
+      </ul>
+
+      <h2>3. Serviços de terceiros</h2>
+      <ul>
+        <li>Cloudflare — infraestrutura de verificação de licenças</li>
+        <li>Tribute — processamento de pagamentos</li>
+        <li>Sentry — relatórios de falhas, ativados por padrão e que podem ser desativados em Configurações (dados armazenados na União Europeia, região da Alemanha)</li>
+        <li>PostHog — análise de produto, ativada por padrão e que pode ser desativada em Configurações (PostHog EU Cloud, dados armazenados na União Europeia)</li>
+        <li>Hugging Face — download de modelos de IA opcionais diretamente no seu computador quando você escolhe instalá-los</li>
+      </ul>
+
+      <h2>4. Retenção de dados e seus direitos</h2>
+      <p>Mantemos os registros de licenças somente pelo tempo necessário para fornecer acesso à sua licença perpétua e cumprir obrigações legais. Você pode desativar a telemetria a qualquer momento nas Configurações do REELSEE ou solicitar a exclusão das suas comunicações com o suporte entrando em contato pelo e-mail <a href="mailto:support@reelsee.org">support@reelsee.org</a>.</p>
+
+      <h2>5. Fale conosco</h2>
+      <p>E-mail: <a href="mailto:support@reelsee.org">support@reelsee.org</a><br>Site: <a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
+
+    <article id="docZh" class="hidden" lang="zh-CN">
+      <h1>隐私政策</h1>
+      <p class="meta">最后更新：2026年12月14日</p>
+      <p>REELSEE（“我们”或“本应用程序”）是一款适用于 Windows 的桌面视频和音频处理应用程序。我们尊重您的隐私，并将 REELSEE 设计为在您的设备本地处理媒体文件。</p>
+
+      <h2>1. 本地处理媒体</h2>
+      <p>您的视频、音轨、转录文本、生成的音乐和项目文件均在您的计算机本地处理。我们不会将您的媒体文件或转录文本上传到我们的服务器，也不会查看或存储这些内容。</p>
+
+      <h2>2. 我们收集的信息</h2>
+      <ul>
+        <li><strong>许可与试用数据：</strong>当您开始为期 7 天的试用或激活永久许可证时，REELSEE 会与我们托管在 Cloudflare 上的许可服务器通信，以核验您的许可证状态和试用资格。</li>
+        <li><strong>付款信息：</strong>购买由我们的支付服务提供商 Tribute 处理。我们不会收集或存储您的信用卡或银行账户信息。</li>
+        <li><strong>匿名诊断与分析：</strong>此功能默认开启，您可以随时在设置（“匿名诊断和统计信息”）中将其关闭。开启期间，REELSEE 会向 Sentry 发送匿名崩溃报告，并使用随机匿名安装 ID 向 PostHog 发送基本使用事件（例如应用启动、功能使用和错误代码）。发送任何遥测数据之前，REELSEE 会自动删除本地文件路径、电子邮件地址、许可证密钥、令牌、转录文本和提示词。关闭此功能后，REELSEE 将停止发送这些数据。</li>
+        <li><strong>支持沟通：</strong>如果您向 <a href="mailto:support@reelsee.org">support@reelsee.org</a> 发送电子邮件，我们仅会使用您的电子邮件地址和消息来回复您的请求。</li>
+      </ul>
+
+      <h2>3. 第三方服务</h2>
+      <ul>
+        <li>Cloudflare — 许可证验证基础设施</li>
+        <li>Tribute — 付款处理</li>
+        <li>Sentry — 崩溃报告，默认开启且可在设置中关闭（数据存储在欧盟德国区域）</li>
+        <li>PostHog — 产品分析，默认开启且可在设置中关闭（PostHog EU Cloud，数据存储在欧盟）</li>
+        <li>Hugging Face — 当您选择安装可选 AI 模型时，将模型直接下载到您的计算机</li>
+      </ul>
+
+      <h2>4. 数据保留与您的权利</h2>
+      <p>我们仅在为您提供永久许可证访问权限及履行法律义务所必需的期限内保留许可记录。您可以随时在 REELSEE 设置中关闭遥测，也可以通过联系 <a href="mailto:support@reelsee.org">support@reelsee.org</a> 请求删除您与支持团队的往来邮件。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>电子邮件：<a href="mailto:support@reelsee.org">support@reelsee.org</a><br>网站：<a href="https://reelsee.org">https://reelsee.org</a></p>
+    </article>
   </main>
 
   <footer>
     <span>© 2026 REELSEE</span>
     <div>
-      <a href="index.html">Home</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a>
+      <a href="index.html" id="footerHome">Home</a> · <a href="terms.html" id="footerTerms">Terms</a> · <a href="mailto:support@reelsee.org">support@reelsee.org</a>
     </div>
   </footer>
 
   <script>
-    const docEn = document.getElementById('docEn');
-    const docRu = document.getElementById('docRu');
     const langSelect = document.getElementById('langToggle');
-    const titles = { en: 'Privacy Policy — REELSEE', ru: 'Политика конфиденциальности — REELSEE' };
-    function setLang(lang) {
-      const isRu = lang === 'ru';
-      docEn.classList.toggle('hidden', isRu);
-      docRu.classList.toggle('hidden', !isRu);
-      document.documentElement.lang = isRu ? 'ru' : 'en';
-      document.title = titles[isRu ? 'ru' : 'en'];
-      langSelect.value = isRu ? 'ru' : 'en';
-    }
+    const articles = {
+      ru: document.getElementById('docRu'),
+      en: document.getElementById('docEn'),
+      de: document.getElementById('docDe'),
+      es: document.getElementById('docEs'),
+      fr: document.getElementById('docFr'),
+      hi: document.getElementById('docHi'),
+      ja: document.getElementById('docJa'),
+      ko: document.getElementById('docKo'),
+      'pt-BR': document.getElementById('docPt'),
+      'zh-CN': document.getElementById('docZh')
+    };
+    const pageCopy = {
+      en: { title: 'Privacy Policy — REELSEE', language: 'Language', home: 'Home', terms: 'Terms' },
+      ru: { title: 'Политика конфиденциальности — REELSEE', language: 'Язык', home: 'Главная', terms: 'Условия' },
+      de: { title: 'Datenschutzerklärung — REELSEE', language: 'Sprache', home: 'Startseite', terms: 'Nutzungsbedingungen' },
+      es: { title: 'Política de privacidad — REELSEE', language: 'Idioma', home: 'Inicio', terms: 'Términos' },
+      fr: { title: 'Politique de confidentialité — REELSEE', language: 'Langue', home: 'Accueil', terms: 'Conditions' },
+      hi: { title: 'गोपनीयता नीति — REELSEE', language: 'भाषा', home: 'होम', terms: 'नियम' },
+      ja: { title: 'プライバシーポリシー — REELSEE', language: '言語', home: 'ホーム', terms: '利用規約' },
+      ko: { title: '개인정보 처리방침 — REELSEE', language: '언어', home: '홈', terms: '이용 약관' },
+      'pt-BR': { title: 'Política de Privacidade — REELSEE', language: 'Idioma', home: 'Início', terms: 'Termos' },
+      'zh-CN': { title: '隐私政策 — REELSEE', language: '语言', home: '首页', terms: '条款' }
+    };
     const LANG_KEY = 'reelsee-site-lang';
+    function normalizeLang(value, allowRegional = false) {
+      if (typeof value !== 'string') return null;
+      const locale = value.trim().replace('_', '-').toLowerCase();
+      const exact = Object.keys(articles).find(lang => lang.toLowerCase() === locale);
+      if (exact) return exact;
+      if (locale === 'pt') return 'pt-BR';
+      if (locale === 'zh') return 'zh-CN';
+      if (allowRegional) {
+        const primary = locale.split('-')[0];
+        if (primary === 'pt') return 'pt-BR';
+        if (primary === 'zh') return 'zh-CN';
+        return articles[primary] ? primary : null;
+      }
+      return null;
+    }
+    function setLang(lang) {
+      const selected = normalizeLang(lang) || 'en';
+      Object.entries(articles).forEach(([locale, article]) => {
+        article.classList.toggle('hidden', locale !== selected);
+      });
+      const copy = pageCopy[selected];
+      document.documentElement.lang = selected;
+      document.title = copy.title;
+      document.getElementById('langLabel').textContent = copy.language;
+      langSelect.value = selected;
+      document.getElementById('footerHome').textContent = copy.home;
+      document.getElementById('footerTerms').textContent = copy.terms;
+      document.querySelectorAll('a[href="index.html"], a[href="privacy.html"], a[href="terms.html"]').forEach(link => {
+        link.setAttribute('href', link.getAttribute('href').split('?')[0] + '?lang=' + selected);
+      });
+      try {
+        const currentUrl = new URL(window.location.href);
+        currentUrl.searchParams.set('lang', selected);
+        window.history.replaceState(null, '', currentUrl);
+      } catch (e) {}
+      saveLang(selected);
+    }
     function saveLang(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch (e) {} }
     langSelect.addEventListener('change', () => {
-      const lang = langSelect.value === 'ru' ? 'ru' : 'en';
+      const lang = normalizeLang(langSelect.value) || 'en';
       setLang(lang);
       saveLang(lang);
     });
     (function initLang() {
-      let lang = (navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en';
-      try {
-        const q = new URLSearchParams(location.search).get('lang');
-        const saved = localStorage.getItem(LANG_KEY);
-        if (q === 'ru' || q === 'en') lang = q;
-        else if (saved === 'ru' || saved === 'en') lang = saved;
-      } catch (e) {}
-      setLang(lang);
+      const queryLang = normalizeLang(new URLSearchParams(location.search).get('lang'));
+      let savedLang = null;
+      try { savedLang = normalizeLang(localStorage.getItem(LANG_KEY)); } catch (e) {}
+      const browserLangs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ''];
+      const browserLang = browserLangs.map(value => normalizeLang(value, true)).find(Boolean);
+      const preferred = queryLang || savedLang || browserLang ||
+        ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en');
+      setLang(preferred);
     })();
   </script>
 </body>
