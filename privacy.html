@@ -124,9 +124,21 @@
       btnRu.classList.toggle('active', isRu);
       document.documentElement.lang = isRu ? 'ru' : 'en';
     }
-    btnEn.addEventListener('click', () => setLang('en'));
-    btnRu.addEventListener('click', () => setLang('ru'));
-    if (new URLSearchParams(location.search).get('lang') === 'ru') setLang('ru');
+    const LANG_KEY = 'reelsee-site-lang';
+    function saveLang(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch (e) {} }
+    btnEn.addEventListener('click', () => { setLang('en'); saveLang('en'); });
+    btnRu.addEventListener('click', () => { setLang('ru'); saveLang('ru'); });
+    (function initLang() {
+      let lang = 'ru';
+      try {
+        const q = new URLSearchParams(location.search).get('lang');
+        const saved = localStorage.getItem(LANG_KEY);
+        if (q === 'ru' || q === 'en') lang = q;
+        else if (saved === 'ru' || saved === 'en') lang = saved;
+        else if ((navigator.language || '').toLowerCase().indexOf('en') === 0) lang = 'en';
+      } catch (e) {}
+      setLang(lang);
+    })();
   </script>
 </body>
 </html>
