@@ -570,6 +570,10 @@
         button.title = copy.switchLanguage;
       }
       try { localStorage.setItem('reelsee-site-lang', lang); } catch (e) {}
+      ['privacyLink', 'termsLink'].forEach(function (id) {
+        const link = document.getElementById(id);
+        if (link) link.setAttribute('href', link.getAttribute('href').split('?')[0] + '?lang=' + lang);
+      });
     }
     (function () {
       try {
