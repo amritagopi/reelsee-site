@@ -442,7 +442,20 @@
             </button>
             <div class="faq-answer">
               <div class="faq-answer-inner">
-                <p data-i18n="faqA8">Windows 10 или 11 (64-бит) и 8 ГБ оперативной памяти (рекомендуется 16 ГБ). Рекомендуется видеокарта с 4 ГБ видеопамяти и больше (NVIDIA или совместимый ускоритель). Без видеокарты REELSEE тоже может работать на процессоре, но заметно медленнее, особенно очистка звука. Свободное место на диске: около 2 ГБ для самого приложения, до ~6 ГБ для локальных ИИ-моделей и GPU-модуля (загружаются один раз по мере надобности), плюс место для видеофайлов (рекомендуется иметь 10–12 ГБ свободного места).</p>
+                <p data-i18n="faqA8">Windows 10 или 11 (64-бит) и 8 ГБ оперативной памяти (рекомендуется 16 ГБ). Рекомендуется видеокарта с 4 ГБ видеопамяти и больше (NVIDIA или совместимый ускоритель). Без видеокарты REELSEE тоже может работать на процессоре, но заметно медленнее, особенно очистка звука. Рекомендуется 6–8 ГБ свободного места без NVIDIA и 15 ГБ с видеокартой NVIDIA с запасом под видеофайлы.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faqQ9">Что происходит при первом запуске и сколько места нужно на диске?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="currentColor" focusable="false"><path d="M8 2a.75.75 0 0 1 .75.75v4.5h4.5a.75.75 0 0 1 0 1.5h-4.5v4.5a.75.75 0 0 1-1.5 0v-4.5h-4.5a.75.75 0 0 1 0-1.5h4.5v-4.5A.75.75 0 0 1 8 2z"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="faqA9">При первом запуске нужен интернет один раз, чтобы активировать 7-дневный пробный период или лицензионный ключ. Очистка звука и сокращение пауз готовы сразу после установки (~2,2 ГБ на диске). Остальные модули скачиваются один раз, когда вы впервые включаете нужную функцию: модель Whisper для субтитров (~1,5 ГБ), ускоритель видео DirectML (~1 ГБ) и на ПК с видеокартой NVIDIA — CUDA-модуль (~2,5 ГБ загрузки, ~4,3 ГБ после установки; во время распаковки требуется 9 ГБ свободного места, затем временные файлы удаляются автоматически). Итого на диске без учёта видео: ~3,8–4,8 ГБ без NVIDIA и ~8–9 ГБ с NVIDIA (пик при установке — ~12–13 ГБ). После загрузки всё работает полностью локально, без интернета.</p>
               </div>
             </div>
           </div>
@@ -505,7 +518,9 @@
         "faqQ7": "Что делать, если ключ не активируется?",
         "faqA7": "Если приложение пишет, что лицензионный ключ неверный, проверьте, что он скопирован целиком, без пробелов в начале и в конце. Если не помогло, напишите на support@reelsee.org и приложите данные заказа — мы поможем. Если ключ верный, но активация не проходит, возможно, достигнут лимит в 2 компьютера — напишите в поддержку, и мы сбросим привязку. Для первой активации нужен интернет; после неё лицензия работает без сети.",
         "faqQ8": "Какие системные требования?",
-        "faqA8": "Windows 10 или 11 (64-бит) и 8 ГБ оперативной памяти (рекомендуется 16 ГБ). Рекомендуется видеокарта с 4 ГБ видеопамяти и больше (NVIDIA или совместимый ускоритель). Без видеокарты REELSEE тоже может работать на процессоре, но заметно медленнее, особенно очистка звука. Свободное место на диске: около 2 ГБ для самого приложения, до ~6 ГБ для локальных ИИ-моделей и GPU-модуля (загружаются один раз по мере надобности), плюс место для видеофайлов (рекомендуется иметь 10–12 ГБ свободного места).",
+        "faqA8": "Windows 10 или 11 (64-бит) и 8 ГБ оперативной памяти (рекомендуется 16 ГБ). Рекомендуется видеокарта с 4 ГБ видеопамяти и больше (NVIDIA или совместимый ускоритель). Без видеокарты REELSEE тоже может работать на процессоре, но заметно медленнее, особенно очистка звука. Рекомендуется 6–8 ГБ свободного места без NVIDIA и 15 ГБ с видеокартой NVIDIA с запасом под видеофайлы.",
+        "faqQ9": "Что происходит при первом запуске и сколько места нужно на диске?",
+        "faqA9": "При первом запуске нужен интернет один раз, чтобы активировать 7-дневный пробный период или лицензионный ключ. Очистка звука и сокращение пауз готовы сразу после установки (~2,2 ГБ на диске). Остальные модули скачиваются один раз, когда вы впервые включаете нужную функцию: модель Whisper для субтитров (~1,5 ГБ), ускоритель видео DirectML (~1 ГБ) и на ПК с видеокартой NVIDIA — CUDA-модуль (~2,5 ГБ загрузки, ~4,3 ГБ после установки; во время распаковки требуется 9 ГБ свободного места, затем временные файлы удаляются автоматически). Итого на диске без учёта видео: ~3,8–4,8 ГБ без NVIDIA и ~8–9 ГБ с NVIDIA (пик при установке — ~12–13 ГБ). После загрузки всё работает полностью локально, без интернета.",
         "faqAsideText": "Не нашли ответ на свой вопрос?",
         "faqAsideLink": "напишите в поддержку →",
         "planetAlt": "Тёмная планета, тёплый свет по краю",
@@ -580,7 +595,9 @@
         "faqQ7": "What if my key won’t activate?",
         "faqA7": "If the app says the license key is invalid, make sure you copied the whole key with no spaces at the start or end. If that doesn’t help, email support@reelsee.org with your order details and we’ll sort it out. If the key is correct but activation still fails, you may have reached the 2-computer limit — email support and we will reset the binding. The first activation needs an internet connection; after that the license works offline.",
         "faqQ8": "What are the system requirements?",
-        "faqA8": "Windows 10 or 11 (64-bit) and 8 GB of RAM (16 GB recommended). A graphics card with 4 GB of video memory or more is recommended (NVIDIA or a compatible accelerator). Without one, REELSEE can still run on the CPU, but noticeably slower, especially audio cleanup. Disk space: about 2 GB for the app itself, up to ~6 GB for local AI models and the GPU module (downloaded once as needed), plus space for video files (10–12 GB free recommended).",
+        "faqA8": "Windows 10 or 11 (64-bit) and 8 GB of RAM (16 GB recommended). A graphics card with 4 GB of video memory or more is recommended (NVIDIA or a compatible accelerator). Without one, REELSEE can still run on the CPU, but noticeably slower, especially audio cleanup. We recommend 6–8 GB of free disk space without NVIDIA and 15 GB with an NVIDIA graphics card, with extra room for video files.",
+        "faqQ9": "What happens on the first launch, and how much disk space is needed?",
+        "faqA9": "On the first launch, internet access is needed once to activate the 7-day trial or license key. Voice cleanup and pause shortening are ready immediately after installation (~2.2 GB on disk). Other modules are downloaded once when you first enable the corresponding feature: the Whisper model for subtitles (~1.5 GB), the DirectML video accelerator (~1 GB), and, on PCs with NVIDIA graphics, the CUDA module (~2.5 GB download, ~4.3 GB installed; 9 GB of free space is required during unpacking, after which temporary files are removed automatically). Total disk use, excluding videos, is ~3.8–4.8 GB without NVIDIA and ~8–9 GB with NVIDIA (installation peak: ~12–13 GB). After downloading, everything works fully locally without internet.",
         "faqAsideText": "Can't find what you are looking for?",
         "faqAsideLink": "contact support team →",
         "planetAlt": "A dark planet with a warm rim of light",
@@ -655,7 +672,9 @@
         "faqQ7": "Was tun, wenn sich der Schlüssel nicht aktivieren lässt?",
         "faqA7": "Wenn die App meldet, dass der Lizenzschlüssel ungültig ist, prüfen Sie, ob Sie ihn vollständig und ohne Leerzeichen am Anfang oder Ende kopiert haben. Hilft das nicht, schreiben Sie mit den Bestelldaten an support@reelsee.org – wir helfen Ihnen weiter. Ist der Schlüssel korrekt und die Aktivierung schlägt trotzdem fehl, ist möglicherweise das Limit von 2 Computern erreicht – schreiben Sie an den Support, wir setzen die Zuordnung zurück. Für die erste Aktivierung wird eine Internetverbindung benötigt; danach funktioniert die Lizenz offline.",
         "faqQ8": "Welche Systemanforderungen gibt es?",
-        "faqA8": "Windows 10 oder 11 (64 Bit) und 8 GB RAM (empfohlen: 16 GB). Empfohlen wird eine Grafikkarte mit 4 GB Videospeicher oder mehr (NVIDIA oder kompatibler Beschleuniger). Ohne Grafikkarte läuft REELSEE auch auf dem Prozessor, aber deutlich langsamer – besonders die Audiobereinigung. Speicherplatz: etwa 2 GB für die Anwendung selbst, bis zu ~6 GB für lokale KI-Modelle und das GPU-Modul (werden bei Bedarf einmalig heruntergeladen) sowie zusätzlicher Platz für Videodateien (10–12 GB freier Speicherplatz empfohlen).",
+        "faqA8": "Windows 10 oder 11 (64 Bit) und 8 GB RAM (empfohlen: 16 GB). Empfohlen wird eine Grafikkarte mit 4 GB Videospeicher oder mehr (NVIDIA oder kompatibler Beschleuniger). Ohne Grafikkarte läuft REELSEE auch auf dem Prozessor, aber deutlich langsamer – besonders die Audiobereinigung. Ohne NVIDIA empfehlen wir 6–8 GB freien Speicherplatz, mit NVIDIA-Grafikkarte 15 GB, zusätzlich Platz für Videodateien.",
+        "faqQ9": "Was passiert beim ersten Start und wie viel Speicherplatz wird benötigt?",
+        "faqA9": "Beim ersten Start wird einmalig eine Internetverbindung für die Aktivierung der 7-tägigen Testphase oder des Lizenzschlüssels benötigt. Sprachbereinigung und Pausenverkürzung sind direkt nach der Installation einsatzbereit (~2,2 GB auf der Festplatte). Weitere Module werden einmalig heruntergeladen, wenn Sie die jeweilige Funktion erstmals aktivieren: das Whisper-Modell für Untertitel (~1,5 GB), der DirectML-Videobeschleuniger (~1 GB) und auf PCs mit NVIDIA-Grafikkarte das CUDA-Modul (~2,5 GB Download, ~4,3 GB nach der Installation; beim Entpacken sind 9 GB frei erforderlich, temporäre Dateien werden danach automatisch gelöscht). Insgesamt werden ohne Videos ~3,8–4,8 GB ohne NVIDIA und ~8–9 GB mit NVIDIA benötigt (Installationsspitze: ~12–13 GB). Nach dem Download funktioniert alles vollständig lokal und ohne Internet.",
         "faqAsideText": "Haben Sie nicht gefunden, wonach Sie suchen?",
         "faqAsideLink": "Support kontaktieren →",
         "planetAlt": "Ein dunkler Planet mit einem warmen Lichtrand",
@@ -730,7 +749,9 @@
         "faqQ7": "¿Qué hago si la clave no se activa?",
         "faqA7": "Si la aplicación indica que la clave de licencia no es válida, comprueba que la hayas copiado completa, sin espacios al principio ni al final. Si no se soluciona, escribe a support@reelsee.org con los datos del pedido y te ayudaremos. Si la clave es correcta pero la activación sigue fallando, quizá se alcanzó el límite de 2 ordenadores: escriba a soporte y restableceremos la vinculación. La primera activación requiere conexión a internet; después, la licencia funciona sin conexión.",
         "faqQ8": "¿Cuáles son los requisitos del sistema?",
-        "faqA8": "Windows 10 u 11 (64 bits) y 8 GB de RAM (se recomiendan 16 GB). Se recomienda una tarjeta gráfica con 4 GB de memoria de video o más (NVIDIA o un acelerador compatible). Sin ella, REELSEE también funciona con el procesador, pero bastante más lento, sobre todo en la limpieza de audio. Espacio en disco: unos 2 GB para la aplicación, hasta ~6 GB para los modelos de IA locales y el módulo de GPU (se descargan una sola vez cuando se necesitan), además de espacio para los archivos de vídeo (se recomiendan 10–12 GB libres).",
+        "faqA8": "Windows 10 u 11 (64 bits) y 8 GB de RAM (se recomiendan 16 GB). Se recomienda una tarjeta gráfica con 4 GB de memoria de video o más (NVIDIA o un acelerador compatible). Sin ella, REELSEE también funciona con el procesador, pero bastante más lento, sobre todo en la limpieza de audio. Se recomienda tener 6–8 GB libres sin NVIDIA y 15 GB con una tarjeta NVIDIA, además de espacio adicional para los archivos de vídeo.",
+        "faqQ9": "¿Qué sucede en el primer inicio y cuánto espacio en disco se necesita?",
+        "faqA9": "En el primer inicio se necesita internet una sola vez para activar el periodo de prueba de 7 días o la clave de licencia. La limpieza de voz y el recorte de pausas están listos justo después de la instalación (~2.2 GB en disco). Los demás módulos se descargan una sola vez cuando activas la función correspondiente por primera vez: el modelo Whisper para subtítulos (~1.5 GB), el acelerador de vídeo DirectML (~1 GB) y, en equipos con NVIDIA, el módulo CUDA (~2.5 GB de descarga, ~4.3 GB instalados; durante la extracción se requieren 9 GB libres y luego los temporales se eliminan automáticamente). En total, sin contar los vídeos: ~3.8–4.8 GB sin NVIDIA y ~8–9 GB con NVIDIA (pico de instalación: ~12–13 GB). Después de la descarga, todo funciona completamente en local y sin internet.",
         "faqAsideText": "¿No encuentras lo que buscas?",
         "faqAsideLink": "contacta con soporte →",
         "planetAlt": "Un planeta oscuro con un cálido borde de luz",
@@ -805,7 +826,9 @@
         "faqQ7": "Que faire si la clé ne s’active pas ?",
         "faqA7": "Si l’application indique que la clé de licence est invalide, vérifiez que vous l’avez copiée en entier, sans espace au début ni à la fin. Si cela ne suffit pas, écrivez à support@reelsee.org en joignant les informations de la commande, nous vous aiderons. Si la clé est correcte mais que l’activation échoue toujours, la limite de 2 ordinateurs est peut-être atteinte : écrivez au support et nous réinitialiserons l’association. La première activation nécessite une connexion Internet ; ensuite, la licence fonctionne hors ligne.",
         "faqQ8": "Quelle configuration est requise ?",
-        "faqA8": "Windows 10 ou 11 (64 bits) et 8 Go de RAM (16 Go recommandés). Une carte graphique avec 4 Go de mémoire vidéo ou plus est recommandée (NVIDIA ou accélérateur compatible). Sans elle, REELSEE peut aussi fonctionner sur le processeur, mais nettement plus lentement, surtout pour le nettoyage audio. Espace disque : environ 2 Go pour l’application elle-même, jusqu’à ~6 Go pour les modèles d’IA locaux et le module GPU (téléchargés une seule fois selon les besoins), plus de l’espace pour les fichiers vidéo (10–12 Go d’espace libre recommandés).",
+        "faqA8": "Windows 10 ou 11 (64 bits) et 8 Go de RAM (16 Go recommandés). Une carte graphique avec 4 Go de mémoire vidéo ou plus est recommandée (NVIDIA ou accélérateur compatible). Sans elle, REELSEE peut aussi fonctionner sur le processeur, mais nettement plus lentement, surtout pour le nettoyage audio. Prévoyez 6–8 Go libres sans NVIDIA et 15 Go avec une carte NVIDIA, avec de l’espace supplémentaire pour les fichiers vidéo.",
+        "faqQ9": "Que se passe-t-il au premier lancement et combien d’espace disque faut-il ?",
+        "faqA9": "Au premier lancement, une connexion Internet est nécessaire une seule fois pour activer la période d’essai de 7 jours ou la clé de licence. Le nettoyage vocal et le raccourcissement des pauses sont prêts immédiatement après l’installation (~2,2 Go sur le disque). Les autres modules sont téléchargés une seule fois lors de la première activation de la fonction correspondante : le modèle Whisper pour les sous-titres (~1,5 Go), l’accélérateur vidéo DirectML (~1 Go), et sur les PC avec NVIDIA, le module CUDA (~2,5 Go téléchargés, ~4,3 Go installés ; 9 Go libres sont nécessaires pendant la décompression, puis les fichiers temporaires sont supprimés automatiquement). Au total, hors vidéos : ~3,8–4,8 Go sans NVIDIA et ~8–9 Go avec NVIDIA (pic d’installation : ~12–13 Go). Une fois téléchargés, tous les modules fonctionnent entièrement localement, sans Internet.",
         "faqAsideText": "Vous ne trouvez pas ce que vous cherchez ?",
         "faqAsideLink": "contacter l’assistance →",
         "planetAlt": "Une planète sombre bordée d’un halo de lumière chaude",
@@ -880,7 +903,9 @@
         "faqQ7": "अगर कुंजी सक्रिय न हो तो क्या करें?",
         "faqA7": "अगर ऐप बताए कि लाइसेंस कुंजी अमान्य है, तो जाँच लें कि आपने पूरी कुंजी कॉपी की है और शुरू या अंत में कोई स्पेस नहीं है। इससे भी बात न बने, तो ऑर्डर की जानकारी के साथ support@reelsee.org पर लिखें, हम मदद करेंगे। यदि कुंजी सही है फिर भी सक्रियण नहीं हो रहा, तो हो सकता है 2 कंप्यूटरों की सीमा पूरी हो गई हो — सहायता को लिखें, हम बाइंडिंग रीसेट कर देंगे। पहली बार सक्रियण के लिए इंटरनेट आवश्यक है; उसके बाद लाइसेंस ऑफ़लाइन भी काम करता है।",
         "faqQ8": "सिस्टम आवश्यकताएँ क्या हैं?",
-        "faqA8": "Windows 10 या 11 (64-बिट) और 8 GB RAM (16 GB अनुशंसित)। 4 GB या अधिक वीडियो मेमोरी वाला ग्राफ़िक्स कार्ड अनुशंसित है (NVIDIA या संगत एक्सेलरेटर)। इसके बिना भी REELSEE प्रोसेसर पर चल सकता है, लेकिन काफ़ी धीमा, खासकर ऑडियो साफ़ करने में। डिस्क स्थान: ऐप के लिए लगभग 2 GB, स्थानीय AI मॉडल और GPU मॉड्यूल के लिए अधिकतम ~6 GB (ज़रूरत पड़ने पर एक बार डाउनलोड होते हैं), साथ ही वीडियो फ़ाइलों के लिए जगह (10–12 GB खाली स्थान रखने की सलाह है)।",
+        "faqA8": "Windows 10 या 11 (64-बिट) और 8 GB RAM (16 GB अनुशंसित)। 4 GB या अधिक वीडियो मेमोरी वाला ग्राफ़िक्स कार्ड अनुशंसित है (NVIDIA या संगत एक्सेलरेटर)। इसके बिना भी REELSEE प्रोसेसर पर चल सकता है, लेकिन काफ़ी धीमा, खासकर ऑडियो साफ़ करने में। NVIDIA के बिना 6–8 GB मुक्त जगह और NVIDIA ग्राफ़िक्स कार्ड के साथ 15 GB जगह रखने की सलाह है, साथ में वीडियो फ़ाइलों के लिए अतिरिक्त जगह रखें।",
+        "faqQ9": "पहली बार लॉन्च करने पर क्या होता है और कितनी डिस्क जगह चाहिए?",
+        "faqA9": "पहली बार लॉन्च करने पर 7-दिवसीय ट्रायल या लाइसेंस कुंजी सक्रिय करने के लिए इंटरनेट की आवश्यकता सिर्फ़ एक बार होती है। आवाज़ साफ़ करने और पॉज़ कम करने की सुविधाएँ इंस्टॉलेशन के तुरंत बाद तैयार होती हैं (~2.2 GB डिस्क जगह)। बाकी मॉड्यूल पहली बार संबंधित फ़ीचर चालू करने पर एक बार डाउनलोड होते हैं: सबटाइटल के लिए Whisper मॉडल (~1.5 GB), DirectML वीडियो एक्सेलरेटर (~1 GB), और NVIDIA ग्राफ़िक्स वाले PC पर CUDA मॉड्यूल (~2.5 GB डाउनलोड, इंस्टॉल होने पर ~4.3 GB; अनपैकिंग के दौरान 9 GB खाली जगह चाहिए; इसके बाद अस्थायी फ़ाइलें अपने आप हट जाती हैं)। वीडियो छोड़कर कुल डिस्क उपयोग: NVIDIA के बिना ~3.8–4.8 GB और NVIDIA के साथ ~8–9 GB (इंस्टॉलेशन में अधिकतम ~12–13 GB)। डाउनलोड के बाद सब कुछ पूरी तरह स्थानीय रूप से, इंटरनेट के बिना चलता है।",
         "faqAsideText": "क्या आपको अपनी ज़रूरत का जवाब नहीं मिला?",
         "faqAsideLink": "सपोर्ट टीम से संपर्क करें →",
         "planetAlt": "गहरा ग्रह, जिसके किनारे पर गर्म रोशनी है",
@@ -955,7 +980,9 @@
         "faqQ7": "キーが有効化できない場合はどうすればよいですか？",
         "faqA7": "アプリに無効なライセンスキーと表示された場合は、キーを先頭から末尾まですべてコピーしたか、前後に余分なスペースがないかご確認ください。解決しない場合は、注文情報を添えてsupport@reelsee.orgまでご連絡ください。 キーが正しいのに認証できない場合は、2台までの上限に達している可能性があります。サポートまでご連絡いただければ、紐づけをリセットします。初回の認証にはインターネット接続が必要で、認証後はオフラインでもライセンスが有効です。",
         "faqQ8": "動作環境を教えてください",
-        "faqA8": "Windows 10または11（64ビット）、メモリ8GB（16GB推奨）。ビデオメモリ4GB以上のグラフィックカード（NVIDIAまたは互換アクセラレーター）を推奨します。グラフィックカードがなくてもCPUで動作しますが、特に音声のノイズ除去にはかなり時間がかかります。 ディスク容量：アプリ本体に約2GB、ローカルAIモデルとGPUモジュールに最大約6GB（必要に応じて一度だけダウンロード）、さらに動画ファイル用の空き容量が必要です（10～12GBの空き容量を推奨）。",
+        "faqA8": "Windows 10または11（64ビット）、メモリ8GB（16GB推奨）。ビデオメモリ4GB以上のグラフィックカード（NVIDIAまたは互換アクセラレーター）を推奨します。グラフィックカードがなくてもCPUで動作しますが、特に音声ノイズ除去ではかなり遅くなります。NVIDIAなしの場合は空き容量6～8GB、NVIDIAグラフィックカードの場合は15GBを推奨し、動画ファイル用の余裕も確保してください。",
+        "faqQ9": "初回起動時には何が行われ、どのくらいのディスク容量が必要ですか？",
+        "faqA9": "初回起動時に、7日間のトライアルまたはライセンスキーを有効化するために一度だけインターネット接続が必要です。音声クリーニングと無音の短縮はインストール直後から利用できます（ディスク約2.2GB）。その他のモジュールは、対応機能を初めて有効にするときに一度だけダウンロードされます：字幕用Whisperモデル（約1.5GB）、DirectML動画アクセラレーター（約1GB）、NVIDIAグラフィックカード搭載PC向けCUDAモジュール（ダウンロード約2.5GB、インストール後約4.3GB。展開中は9GBの空き容量が必要で、その後一時ファイルは自動削除）。動画を除く合計は、NVIDIAなしで約3.8～4.8GB、NVIDIAありで約8～9GBです（インストールピーク時は約12～13GB）。ダウンロード後はすべてローカルで動作し、インターネット接続は不要です。",
         "faqAsideText": "お探しの答えが見つかりませんか？",
         "faqAsideLink": "サポートにお問い合わせください →",
         "planetAlt": "縁に暖かな光をまとった暗い惑星",
@@ -1030,7 +1057,9 @@
         "faqQ7": "키가 활성화되지 않으면 어떻게 하나요?",
         "faqA7": "앱에 유효하지 않은 라이선스 키라고 표시되면 키를 처음부터 끝까지 모두 복사했는지, 앞뒤에 공백이 없는지 확인해 주세요. 그래도 해결되지 않으면 주문 정보를 첨부해 support@reelsee.org로 문의해 주세요. 키가 올바른데도 인증되지 않는다면 2대 제한에 도달했을 수 있습니다. 지원팀에 문의하시면 연결을 초기화해 드립니다. 첫 인증에는 인터넷 연결이 필요하며, 이후에는 오프라인에서도 라이선스가 작동합니다.",
         "faqQ8": "시스템 요구 사양은 어떻게 되나요?",
-        "faqA8": "Windows 10 또는 11(64비트), RAM 8GB(16GB 권장)가 필요해요. 비디오 메모리 4GB 이상의 그래픽 카드(NVIDIA 또는 호환 가속기)를 권장해요. 그래픽 카드가 없어도 CPU로 실행할 수 있지만 특히 오디오 정리는 훨씬 느려요. 디스크 공간: 앱 자체에 약 2GB, 로컬 AI 모델과 GPU 모듈에 최대 ~6GB(필요할 때 한 번 다운로드), 그리고 동영상 파일을 위한 공간이 필요해요(10~12GB 여유 공간 권장).",
+        "faqA8": "Windows 10 또는 11(64비트), RAM 8GB(16GB 권장)가 필요해요. 비디오 메모리 4GB 이상의 그래픽 카드(NVIDIA 또는 호환 가속기)를 권장해요. 그래픽 카드가 없어도 CPU로 실행할 수 있지만 특히 오디오 정리는 훨씬 느려요. NVIDIA 없이 사용하려면 6–8GB, NVIDIA 그래픽 카드를 사용하려면 15GB의 여유 공간을 권장하며 동영상 파일을 위한 추가 공간도 남겨 두세요.",
+        "faqQ9": "처음 실행하면 어떻게 되며, 디스크에 얼마나 많은 공간이 필요한가요?",
+        "faqA9": "처음 실행할 때는 7일 체험판 또는 라이선스 키를 활성화하기 위해 한 번만 인터넷 연결이 필요해요. 음성 정리와 무음 구간 줄이기는 설치 직후 바로 사용할 수 있어요(디스크 약 2.2GB). 나머지 모듈은 해당 기능을 처음 켤 때 한 번만 다운로드돼요: 자막용 Whisper 모델(약 1.5GB), DirectML 영상 가속기(약 1GB), NVIDIA 그래픽 카드가 있는 PC의 CUDA 모듈(다운로드 약 2.5GB, 설치 후 약 4.3GB. 압축 해제 중 9GB의 여유 공간이 필요하며 임시 파일은 자동 삭제돼요). 동영상 제외 합계는 NVIDIA 없이 약 3.8–4.8GB, NVIDIA 사용 시 약 8–9GB예요(설치 최고점 약 12–13GB). 다운로드 후에는 모든 기능이 인터넷 없이 완전히 로컬로 동작해요.",
         "faqAsideText": "원하는 답을 찾지 못하셨나요?",
         "faqAsideLink": "고객 지원에 문의하기 →",
         "planetAlt": "가장자리에 따뜻한 빛이 감도는 어두운 행성",
@@ -1105,7 +1134,9 @@
         "faqQ7": "O que fazer se a chave não ativar?",
         "faqA7": "Se o aplicativo informar que a chave de licença é inválida, confira se você copiou a chave inteira, sem espaços no começo ou no fim. Se não resolver, escreva para support@reelsee.org com os dados do pedido e vamos ajudar. Se a chave estiver correta, mas a ativação continuar falhando, o limite de 2 computadores pode ter sido atingido — escreva para o suporte e redefiniremos o vínculo. A primeira ativação exige conexão com a internet; depois disso, a licença funciona offline.",
         "faqQ8": "Quais são os requisitos do sistema?",
-        "faqA8": "Windows 10 ou 11 (64 bits) e 8 GB de RAM (recomendado: 16 GB). Recomenda-se uma placa de vídeo com 4 GB de memória de vídeo ou mais (NVIDIA ou acelerador compatível). Sem ela, a REELSEE também funciona no processador, mas bem mais devagar, principalmente na limpeza de áudio. Espaço em disco: cerca de 2 GB para o aplicativo, até ~6 GB para os modelos locais de IA e o módulo de GPU (baixados uma única vez quando necessário), além de espaço para os arquivos de vídeo (recomendamos 10–12 GB livres).",
+        "faqA8": "Windows 10 ou 11 (64 bits) e 8 GB de RAM (recomendado: 16 GB). Recomenda-se uma placa de vídeo com 4 GB de memória de vídeo ou mais (NVIDIA ou acelerador compatível). Sem ela, a REELSEE também funciona no processador, mas bem mais devagar, principalmente na limpeza de áudio. Recomendamos 6–8 GB livres sem NVIDIA e 15 GB com uma placa NVIDIA, além de espaço extra para os arquivos de vídeo.",
+        "faqQ9": "O que acontece na primeira execução e quanto espaço em disco é necessário?",
+        "faqA9": "Na primeira execução, é necessária conexão com a internet uma única vez para ativar o período de teste de 7 dias ou a chave de licença. A limpeza de voz e o encurtamento de pausas ficam prontos imediatamente após a instalação (~2,2 GB em disco). Os demais módulos são baixados uma única vez ao ativar pela primeira vez a função correspondente: o modelo Whisper para legendas (~1,5 GB), o acelerador de vídeo DirectML (~1 GB) e, em PCs com NVIDIA, o módulo CUDA (~2,5 GB de download, ~4,3 GB após a instalação; durante a extração são necessários 9 GB livres e os arquivos temporários são removidos automaticamente). Sem contar vídeos, o total é de ~3,8–4,8 GB sem NVIDIA e ~8–9 GB com NVIDIA (pico da instalação: ~12–13 GB). Após o download, tudo funciona totalmente localmente, sem internet.",
         "faqAsideText": "Não encontrou o que procurava?",
         "faqAsideLink": "fale com o suporte →",
         "planetAlt": "Um planeta escuro com um halo de luz quente",
@@ -1180,7 +1211,9 @@
         "faqQ7": "密钥无法激活怎么办？",
         "faqA7": "如果应用提示许可证密钥无效，请确认已完整复制密钥，且开头和结尾没有空格。仍无法解决时，请将订单信息发送至 support@reelsee.org，我们会协助您。 如果密钥正确但仍无法激活，可能已达到 2 台电脑的上限——请联系支持团队，我们会重置绑定。首次激活需要联网，之后许可证可离线使用。",
         "faqQ8": "系统要求是什么？",
-        "faqA8": "Windows 10 或 11（64 位），8 GB 内存（建议 16 GB）。建议配备显存 4 GB 及以上的显卡（NVIDIA 或兼容加速器）。没有显卡时 REELSEE 也能在 CPU 上运行，但会明显更慢，尤其是音频降噪。 磁盘空间：应用本身约需 2 GB，本地 AI 模型和 GPU 模块最多约需 6 GB（按需仅下载一次），此外还需为视频文件预留空间（建议保留 10–12 GB 可用空间）。",
+        "faqA8": "Windows 10 或 11（64 位），8 GB 内存（建议 16 GB）。建议配备显存 4 GB 及以上的显卡（NVIDIA 或兼容加速器）。没有显卡时 REELSEE 也能在 CPU 上运行，但会明显更慢，尤其是音频降噪。建议无 NVIDIA 时预留 6–8 GB 可用空间，使用 NVIDIA 显卡时预留 15 GB，并为视频文件额外预留空间。",
+        "faqQ9": "首次启动时会发生什么，需要多少磁盘空间？",
+        "faqA9": "首次启动时只需联网一次，以激活 7 天试用期或许可证密钥。安装完成后即可立即使用语音清理和停顿缩短功能（约占用 2.2 GB 磁盘空间）。其他模块只会在您第一次启用相应功能时下载一次：字幕用 Whisper 模型（约 1.5 GB）、DirectML 视频加速器（约 1 GB），以及搭载 NVIDIA 显卡的电脑所需的 CUDA 模块（下载约 2.5 GB，安装后约 4.3 GB；解压时需要 9 GB 可用空间，之后临时文件会自动删除）。不计算视频文件时，总占用约为：无 NVIDIA 时 3.8–4.8 GB，有 NVIDIA 时 8–9 GB（安装峰值约 12–13 GB）。下载完成后，一切都可完全在本地运行，无需互联网。",
         "faqAsideText": "没找到您要的答案？",
         "faqAsideLink": "联系客户支持 →",
         "planetAlt": "边缘泛着暖光的暗色行星",
@@ -1564,5 +1597,6 @@
     privacyModal.addEventListener('click', function (event) { if (event.target === privacyModal) privacyModal.classList.remove('active'); });
     document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && privacyModal.classList.contains('active')) { privacyModal.classList.remove('active'); document.getElementById('privacyLink').focus(); } });
   </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{token: 17ec589a5a914679985aa8d553754141}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
