@@ -94,6 +94,9 @@
     .tools-header { text-align:center; max-width:680px; margin:0 auto 40px; }
     .tools-title { margin:0; font-size:clamp(32px,4vw,48px); font-weight:500; letter-spacing:-.02em; }
     .tools-desc { margin:14px 0 0; color:var(--dust); font-size:16px; }
+    .trailer { position:relative; z-index:4; padding:40px 24px 64px; }
+    .trailer-video-wrap { position:relative; max-width:980px; aspect-ratio:16/9; margin:0 auto; overflow:hidden; border:1px solid rgba(250,217,128,.22); border-radius:20px; background:#12151c; box-shadow:0 0 72px rgba(250,217,128,.12); }
+    .trailer-video { display:block; width:100%; height:100%; background:#12151c; }
 
     /* 3D Carousel Section with warm golden aura */
     .carousel-wrap { position:relative; display:flex; justify-content:center; align-items:center; width:100%; min-height:490px; perspective:1100px; transform-style:preserve-3d; }
@@ -232,6 +235,15 @@
         </div>
       </div>
 
+    </section>
+    <section class="trailer" id="trailer" data-i18n-aria="trailerLabel" aria-label="как это работает">
+      <div class="tools-header">
+        <h2 class="tools-title" data-i18n="trailerTitle">REELSEE за 25 секунд</h2>
+        <p class="tools-desc" data-i18n="trailerDesc">25 секунд — от сырой записи до готового материала для монтажа</p>
+      </div>
+      <div class="trailer-video-wrap">
+        <video class="trailer-video" id="trailerVideo" controls playsinline preload="none" poster="assets/trailer-cover-ru.png" src="assets/trailer-ru.mp4"></video>
+      </div>
     </section>
     <section class="tools" id="tools" data-i18n-aria="toolsLabel" aria-label="инструменты">
       <div class="tools-header">
@@ -497,6 +509,9 @@
         "lead": "Загрузите ролик. Речь, паузы, субтитры и картинка обрабатываются здесь. Разбираться в нейросетях не нужно. Файл остаётся на этом компьютере.",
         "activate": "активировать pro",
         "seeTools": "инструменты",
+        "trailerLabel": "как это работает",
+        "trailerTitle": "REELSEE за 25 секунд",
+        "trailerDesc": "25 секунд — от сырой записи до готового материала для монтажа",
         "toolsLabel": "инструменты",
         "toolsTitle": "инструменты монтажа",
         "toolsDesc": "Полный цикл подготовки вашего видео: от первого черновика до публикации",
@@ -574,6 +589,9 @@
         "lead": "Load a video. Speech, pauses, subtitles, and the picture are handled here. You do not need to learn how the models work. The file stays on this computer.",
         "activate": "activate pro",
         "seeTools": "tools",
+        "trailerLabel": "see it in action",
+        "trailerTitle": "REELSEE in 25 seconds",
+        "trailerDesc": "25 seconds from raw recording to edit-ready footage",
         "toolsLabel": "tools",
         "toolsTitle": "editing tools",
         "toolsDesc": "The complete video preparation pipeline: from rough cut to final publish",
@@ -651,6 +669,9 @@
         "lead": "Laden Sie ein Video. Sprache, Pausen, Untertitel und Bild werden hier bearbeitet. Sie müssen nicht lernen, wie die Modelle funktionieren. Die Datei bleibt auf diesem Computer.",
         "activate": "Pro aktivieren",
         "seeTools": "Werkzeuge",
+        "trailerLabel": "in Aktion erleben",
+        "trailerTitle": "REELSEE in 25 Sekunden",
+        "trailerDesc": "25 Sekunden: von der Rohaufnahme zu sofort schnittfertigem Material",
         "toolsLabel": "Werkzeuge",
         "toolsTitle": "Schnittwerkzeuge",
         "toolsDesc": "Der komplette Workflow zur Videovorbereitung: vom Rohschnitt bis zur Veröffentlichung",
@@ -728,6 +749,9 @@
         "lead": "Carga un video. Aquí se procesan el audio, las pausas, los subtítulos y la imagen. No necesitas aprender cómo funcionan los modelos. El archivo permanece en esta computadora.",
         "activate": "activar pro",
         "seeTools": "herramientas",
+        "trailerLabel": "míralo en acción",
+        "trailerTitle": "REELSEE en 25 segundos",
+        "trailerDesc": "25 segundos: de una grabación sin editar a material listo para montar",
         "toolsLabel": "herramientas",
         "toolsTitle": "herramientas de edición",
         "toolsDesc": "El flujo completo para preparar tus videos: desde el primer borrador hasta la publicación",
@@ -805,6 +829,9 @@
         "lead": "Chargez une vidéo. La voix, les pauses, les sous-titres et l’image sont traités ici. Vous n’avez pas besoin de comprendre le fonctionnement des modèles. Le fichier reste sur cet ordinateur.",
         "activate": "activer pro",
         "seeTools": "outils",
+        "trailerLabel": "découvrez-le en action",
+        "trailerTitle": "REELSEE en 25 secondes",
+        "trailerDesc": "25 secondes, de la prise brute aux séquences prêtes à monter",
         "toolsLabel": "outils",
         "toolsTitle": "outils de montage",
         "toolsDesc": "Le processus complet de préparation vidéo : du premier montage à la publication finale",
@@ -882,6 +909,9 @@
         "lead": "वीडियो लोड करें। आवाज़, ठहराव, सबटाइटल और तस्वीर यहीं प्रोसेस होते हैं। आपको मॉडल के काम करने का तरीका सीखने की ज़रूरत नहीं है। फ़ाइल इसी कंप्यूटर पर रहती है।",
         "activate": "Pro सक्रिय करें",
         "seeTools": "टूल देखें",
+        "trailerLabel": "इसे काम करते देखें",
+        "trailerTitle": "25 सेकंड में REELSEE",
+        "trailerDesc": "25 सेकंड में कच्ची रिकॉर्डिंग से एडिटिंग के लिए तैयार फुटेज तक",
         "toolsLabel": "टूल",
         "toolsTitle": "वीडियो संपादन टूल",
         "toolsDesc": "वीडियो तैयार करने की पूरी प्रक्रिया: शुरुआती कट से लेकर अंतिम प्रकाशन तक",
@@ -959,6 +989,9 @@
         "lead": "動画を読み込むだけで、音声、間、字幕、映像をここで処理できます。モデルの仕組みを学ぶ必要はありません。ファイルはこのコンピューター上に残ります。",
         "activate": "Proを有効にする",
         "seeTools": "ツールを見る",
+        "trailerLabel": "実際の動作を見る",
+        "trailerTitle": "25秒でわかるREELSEE",
+        "trailerDesc": "25秒で、撮影した素材から編集ですぐ使える映像へ",
         "toolsLabel": "ツール",
         "toolsTitle": "編集ツール",
         "toolsDesc": "ラフカットから公開まで、動画制作の準備を一貫して行えます",
@@ -1036,6 +1069,9 @@
         "lead": "동영상을 불러오세요. 음성, 무음 구간, 자막, 화면을 여기서 처리해요. AI 모델의 작동 방식을 따로 배울 필요가 없어요. 파일은 이 컴퓨터에 그대로 남아요.",
         "activate": "pro 활성화",
         "seeTools": "도구",
+        "trailerLabel": "실제로 확인하기",
+        "trailerTitle": "25초 만에 보는 REELSEE",
+        "trailerDesc": "25초 만에 원본 녹화본을 바로 편집할 수 있는 영상으로",
         "toolsLabel": "도구",
         "toolsTitle": "편집 도구",
         "toolsDesc": "초안부터 최종 게시까지, 동영상 준비의 모든 과정을 지원해요",
@@ -1113,6 +1149,9 @@
         "lead": "Carregue um vídeo. A fala, as pausas, as legendas e a imagem são processadas aqui. Você não precisa entender como os modelos funcionam. O arquivo fica neste computador.",
         "activate": "ativar pro",
         "seeTools": "ferramentas",
+        "trailerLabel": "veja em ação",
+        "trailerTitle": "REELSEE em 25 segundos",
+        "trailerDesc": "25 segundos: da gravação bruta às imagens prontas para edição",
         "toolsLabel": "ferramentas",
         "toolsTitle": "ferramentas de edição",
         "toolsDesc": "O processo completo de preparação do seu vídeo: do primeiro corte à publicação final",
@@ -1190,6 +1229,9 @@
         "lead": "导入视频。语音、停顿、字幕和画面都可以在这里处理。您无需了解 AI 模型的工作原理。文件会保留在这台电脑上。",
         "activate": "激活 pro",
         "seeTools": "工具",
+        "trailerLabel": "观看实际效果",
+        "trailerTitle": "25 秒了解 REELSEE",
+        "trailerDesc": "25 秒，从原始录制到可直接剪辑的素材",
         "toolsLabel": "工具",
         "toolsTitle": "剪辑工具",
         "toolsDesc": "完整的视频准备流程：从初剪到最终发布",
@@ -1283,6 +1325,19 @@
         const value = copy[el.getAttribute('data-i18n-src')];
         if (value != null && el.getAttribute('src') !== value) el.setAttribute('src', value);
       });
+      const trailerVideo = document.getElementById('trailerVideo');
+      if (trailerVideo) {
+        const trailerSrc = lang === 'ru' ? 'assets/trailer-ru.mp4' : 'assets/trailer-en.mp4';
+        const trailerPoster = lang === 'ru' ? 'assets/trailer-cover-ru.png' : 'assets/trailer-cover-en.png';
+        if (trailerVideo.getAttribute('src') !== trailerSrc) {
+          trailerVideo.pause();
+          trailerVideo.setAttribute('src', trailerSrc);
+          trailerVideo.setAttribute('poster', trailerPoster);
+          trailerVideo.load();
+        } else if (trailerVideo.getAttribute('poster') !== trailerPoster) {
+          trailerVideo.setAttribute('poster', trailerPoster);
+        }
+      }
       const selector = document.getElementById('langToggle');
       if (selector) selector.value = lang;
       const backToTop = document.getElementById('backToTop');
