@@ -21,6 +21,20 @@
   <meta name="twitter:description" content="On-device AI prep for video and voice: voice cleanup, smart pause trimming with Premiere Pro XMP and DaVinci Resolve EDL markers, subtitles, and AI video enhancement.">
   <meta name="twitter:image" content="https://reelsee.org/assets/og-cover.png">
   <link rel="icon" href="assets/app-icon.png?v=2">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '3103611353320927');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
   <style>
     @font-face { font-family: Tektur; src: url('assets/Tektur-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
     :root {
@@ -194,6 +208,7 @@
   </style>
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3103611353320927&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
   <canvas class="site-constellation" id="constellation" aria-hidden="true"></canvas>
   <header>
     <a class="brand" href="#" data-i18n-aria="brandLabel" aria-label="REELSEE — главная">
@@ -1660,6 +1675,14 @@
     document.getElementById('privacyClose').addEventListener('click', function () { privacyModal.classList.remove('active'); document.getElementById('privacyLink').focus(); });
     privacyModal.addEventListener('click', function (event) { if (event.target === privacyModal) privacyModal.classList.remove('active'); });
     document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && privacyModal.classList.contains('active')) { privacyModal.classList.remove('active'); document.getElementById('privacyLink').focus(); } });
+  </script>
+  <script>
+    document.getElementById('storeLink').addEventListener('click', function () {
+      fbq('track', 'Lead', { content_name: 'REELSEE Microsoft Store', content_category: 'download' });
+    });
+    document.getElementById('tributeLink').addEventListener('click', function () {
+      fbq('track', 'InitiateCheckout', { content_name: 'REELSEE Pro', value: 9.99, currency: 'USD' });
+    });
   </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "17ec589a5a914679985aa8d553754141"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
